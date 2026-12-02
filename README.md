@@ -12,7 +12,8 @@ AI Atlas is a comprehensive directory of European AI services and tools. Our mis
 
 - Curated collection of European AI services
 - Focus on innovative generative AI solutions
-- Categorized by functionality (Chat, Image, Video, Audio, etc.)
+- Shows where each company is based, where its data is hosted and which AI models it uses, with a link to every source
+- Categorized by functionality (Chat, Coding, Meetings, Voice, etc.)
 - Country flags indicating company headquarters
 - Clean, responsive UI for easy browsing
 - Open-source and community-driven
@@ -53,18 +54,12 @@ We welcome contributions from the community! Here's how you can help:
 ### Adding a New AI Service
 
 1. Fork the repository
-2. Edit the `src/data/services.ts` file to add a new service to the appropriate category
-3. Follow this format:
-   ```typescript
-   {
-     name: "Service Name",
-     description: "Brief description of the service (max 150 characters)",
-     icon: "🤖", // Choose an appropriate emoji
-     country: "🇪🇺", // Country flag emoji where the company is headquartered
-     link: "https://example.com/",
-   }
-   ```
-4. Submit a pull request with your changes
+2. Add an entry with `"status": "proposed"` to the `items` list in `src/data/atlas.json`. [CONTRIBUTING.md](CONTRIBUTING.md) has the template and what each field means.
+3. Only fill in hosting, legal entity and AI provider from the company's own documents (privacy policy, DPA, subprocessor list, terms), and add those pages to `sources`. Leave anything you can't find as "not found yet".
+4. Run `npm run check:data` to validate the file
+5. Submit a pull request. A maintainer reviews it and sets the service to `listed`.
+
+Prefer not to edit JSON? [Suggest a service in an issue](https://github.com/northwindlabs/ai-atlas/issues/new/choose) instead.
 
 ### Guidelines for Adding Services
 

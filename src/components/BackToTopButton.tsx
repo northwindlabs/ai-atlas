@@ -1,3 +1,5 @@
+'use client';
+
 import { useState, useEffect } from 'react';
 
 export const BackToTopButton = () => {
@@ -18,7 +20,7 @@ export const BackToTopButton = () => {
 
   const scrollToTop = () => {
     window.scrollTo({
-      top: 0,
+      top: (document.getElementById('explore')?.offsetTop ?? 0) - 16,
       behavior: 'smooth',
     });
   };
@@ -30,8 +32,8 @@ export const BackToTopButton = () => {
   return (
     <button
       onClick={scrollToTop}
-      className="fixed bottom-8 right-8 bg-[var(--eu-blue)] text-white p-4 rounded-full shadow-lg hover:bg-[#2c4b99] transition-all z-50 flex items-center gap-2"
-      aria-label="Back to categories"
+      className="fixed bottom-8 right-8 bg-[var(--fg)] text-[var(--bg)] p-3 rounded-full shadow-lg hover:opacity-90 transition-all z-50 flex items-center gap-2"
+      aria-label="Back to filters"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -47,7 +49,7 @@ export const BackToTopButton = () => {
           d="M5 10l7-7m0 0l7 7m-7-7v18"
         />
       </svg>
-      <span className="hidden sm:inline">Back to Categories</span>
+      <span className="hidden sm:inline">Back to filters</span>
     </button>
   );
 };
