@@ -1,56 +1,57 @@
 import type { Metadata } from 'next';
-import { Inter, Montserrat } from 'next/font/google';
+import { Fraunces, Instrument_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import Script from 'next/script';
-import { headers } from 'next/headers';
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '../lib/site';
 
-const inter = Inter({
-  variable: '--font-inter',
+const display = Fraunces({
+  variable: '--font-display',
+  subsets: ['latin'],
+  axes: ['opsz', 'SOFT'],
+  style: ['normal', 'italic'],
+});
+
+const body = Instrument_Sans({
+  variable: '--font-body',
   subsets: ['latin'],
 });
 
-const montserrat = Montserrat({
-  variable: '--font-montserrat',
+const mono = JetBrains_Mono({
+  variable: '--font-mono',
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '500'],
 });
 
-export async function generateMetadata(): Promise<Metadata> {
-  const headersList = await headers();
-  const host = headersList.get('host') || 'aiatlas.eu';
-
-  return {
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: 'European AI Atlas: European AI tools and where your data lives',
+    template: '%s · European AI Atlas',
+  },
+  description: SITE_DESCRIPTION,
+  alternates: {
+    canonical: '/',
+    types: { 'text/plain': '/llms.txt', 'application/json': '/atlas.json' },
+  },
+  openGraph: {
     title: 'European AI Atlas',
-    description:
-      'Discover and explore European AI companies and services across different categories.',
-    metadataBase: new URL(`https://${host}`),
-    openGraph: {
-      title: 'European AI Atlas',
-      description:
-        'Discover and explore European AI companies and services across different categories.',
-      url: '/',
-      siteName: 'European AI Atlas',
-      images: [
-        {
-          url: 'OG.jpg',
-          width: 1200,
-          height: 630,
-          alt: 'European AI Atlas - Discover European AI Companies',
-        },
-      ],
-      locale: 'en_GB',
-      type: 'website',
-    },
-    icons: {
-      icon: [
-        {
-          url: '/europe-logo.svg',
-          href: '/europe-logo.svg',
-        },
-      ],
-    },
-  };
-}
+    description: SITE_DESCRIPTION,
+    url: '/',
+    siteName: SITE_NAME,
+    images: [
+      {
+        url: '/OG.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'European AI Atlas',
+      },
+    ],
+    locale: 'en_GB',
+    type: 'website',
+  },
+  twitter: { card: 'summary_large_image' },
+  icons: { icon: [{ url: '/atlas-mark.svg' }] },
+};
 
 export default function RootLayout({
   children,
@@ -58,9 +59,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    // Font variables live on <html> so the :root brand tokens can use them.
+    <html
+      lang="en"
+      className={`${display.variable} ${body.variable} ${mono.variable}`}
+    >
       <head />
-      <body className={`${inter.variable} ${montserrat.variable} antialiased`}>
+      <body className="antialiased">
         {children}
         <Script
           data-goatcounter="https://aiatlas.goatcounter.com/count"

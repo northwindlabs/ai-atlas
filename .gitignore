@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Internal research notes and the local-only export (never publish)
+/data-internal/
+/src/app/atlas-export.json/
+# Saved copies of the local export
+atlas-export-*.json
+/exports/

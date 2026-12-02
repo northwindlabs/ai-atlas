@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56" role="img" aria-label="European AI Atlas Fully European">
+<title>European AI Atlas Fully European</title>
+<rect x="0.5" y="0.5" width="231" height="55" rx="10" fill="#0b1f5c" stroke="#FFCC00" stroke-opacity=".45"/>
+<g transform="translate(13 13) scale(.15)"><circle cx="100" cy="100" r="96" fill="#003399"/><path d="M100 30 L140 150 L120 150 L110 125 L90 125 L80 150 L60 150 Z" fill="#FFCC00"/><path d="M100 80 L110 110 L90 110 Z" fill="#003399"/><circle cx="100" cy="100" r="40" stroke="#FFCC00" stroke-width="6" stroke-dasharray="8 7" fill="none"/></g><circle cx="39" cy="39" r="7" fill="#0f7a5a" stroke="#ffffff" stroke-width="1.5"/><path d="M35.8 39.2l2.2 2.2 4-4.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="23" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#ffffff" fill-opacity=".72" letter-spacing=".4">EUROPEAN AI ATLAS</text>
+<text x="52" y="40" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Fully European</text>
+</svg>

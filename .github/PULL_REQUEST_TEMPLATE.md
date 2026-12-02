@@ -17,9 +17,9 @@
 **Service Name**:
 **Category**:
 **Description**:
-**Icon (emoji)**:
 **Country**:
 **Website URL**:
+**Sources** (privacy policy, DPA, subprocessor list…):
 **Generative AI Component**: <!-- Briefly describe the generative AI technology used by this service -->
 
 ## Checklist
@@ -29,12 +29,13 @@
 - [ ] I have tested my changes locally
 - [ ] I have run `npm run format` to format my code with Prettier
 - [ ] I have run `npm run lint` to check for any linting issues
+- [ ] I have run `npm run check:data` and it passes
 - [ ] The service I'm adding is headquartered in Europe
 - [ ] The service is currently active and accessible
 - [ ] The service has an innovative generative AI solution as a significant part of its offering
 - [ ] The description is clear, concise, and accurate (max 150 characters)
 - [ ] The link to the service works and points to the official website
-- [ ] I have chosen an appropriate emoji that represents the service well
+- [ ] Hosting, legal entity and AI provider are taken from the company's own documents (or left as not found yet)
 - [ ] I have used the correct country flag emoji for the company's headquarters
 
 ## Additional context

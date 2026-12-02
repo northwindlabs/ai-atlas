@@ -1,4 +1,9 @@
-'use client';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Privacy policy',
+  alternates: { canonical: '/privacy' },
+};
 
 export default function PrivacyPolicy() {
   return (
