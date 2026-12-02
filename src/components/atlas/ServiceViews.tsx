@@ -40,7 +40,7 @@ export function ServiceCard({ i, why }: { i: Item; why?: Why }) {
         <Badges i={i} />
         <span className="more">
           <span>
-            <span className="show">Ownership, hosting &amp; sources</span>
+            <span className="show">Company, hosting &amp; sources</span>
             <span className="hide">Hide details</span>
           </span>
           <Chevron />

@@ -124,7 +124,7 @@ export const AIL: Record<AiChoice, [string, string]> = {
 
 export const EV: Record<Evidence, [string, string]> = {
   policy: ['Policy or agreement', 'var(--s3)'],
-  website: ['Company website', 'var(--s2)'],
+  website: ['Website or other sources', 'var(--s2)'],
   none: ['Nothing found yet', 'var(--s0)'],
 };
 

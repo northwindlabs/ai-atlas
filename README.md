@@ -12,7 +12,7 @@ AI Atlas is a comprehensive directory of European AI services and tools. Our mis
 
 - Curated collection of European AI services
 - Focus on innovative generative AI solutions
-- Shows who owns each service, where its data is hosted and which AI models it uses, with links to the company's own documents
+- Shows where each company is based, where its data is hosted and which AI models it uses, with a link to every source
 - Categorized by functionality (Chat, Coding, Meetings, Voice, etc.)
 - Country flags indicating company headquarters
 - Clean, responsive UI for easy browsing

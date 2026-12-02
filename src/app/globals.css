@@ -230,7 +230,7 @@ h6 {
   font-size: clamp(34px, 5.4vw, 60px);
   line-height: 1.04;
   font-weight: 500;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.008em;
   margin: 0;
   max-width: 17ch;
   text-wrap: balance;
@@ -239,7 +239,6 @@ h6 {
     'opsz' 144;
 }
 .mark {
-  font-style: italic;
   background: linear-gradient(
       transparent 58%,
       color-mix(in srgb, var(--mark) 75%, transparent) 58%,
@@ -1366,4 +1365,92 @@ section.method a {
   font-family: var(--mono);
   font-size: 12px;
   color: #a3a9b8;
+}
+
+/* ---- Legal pages (privacy) --------------------------------------------- */
+.legal {
+  max-width: 68ch;
+  padding-block: 12px 24px;
+}
+.legal .back {
+  display: inline-block;
+  margin: 0 0 28px;
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.legal .back:hover {
+  color: var(--fg);
+}
+.legal h1 {
+  font-size: clamp(30px, 4.2vw, 44px);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -0.008em;
+  margin: 0;
+  font-variation-settings:
+    'SOFT' 30,
+    'opsz' 144;
+}
+.legal section {
+  margin-top: 36px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.legal h2 {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin: 0 0 10px;
+}
+.legal p,
+.legal li,
+.legal dd {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.legal p {
+  margin: 0 0 12px;
+}
+.legal .lede {
+  font-size: 17px;
+  margin: 18px 0 0;
+}
+.legal ul {
+  margin: 0 0 12px;
+  padding-left: 20px;
+  list-style: disc;
+}
+.legal li + li {
+  margin-top: 6px;
+}
+.legal .rights {
+  list-style: none;
+  padding: 0;
+}
+.legal .rights li + li {
+  margin-top: 12px;
+}
+.legal b,
+.legal dt {
+  color: var(--fg);
+  font-weight: 600;
+}
+.legal a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+.legal .contact {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 20px;
+  margin: 12px 0 0;
+}
+.legal .contact dt {
+  font-size: 14px;
+}
+.legal .contact dd {
+  margin: 0;
+  min-width: 0;
 }

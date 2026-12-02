@@ -107,7 +107,7 @@ export function ServiceDetails({ i }: { i: Item }) {
           </dd>
           {i.parent && (
             <>
-              <dt>Owner / parent</dt>
+              <dt>Company</dt>
               <dd>{i.parent}</dd>
             </>
           )}

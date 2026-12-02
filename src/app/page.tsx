@@ -1,5 +1,3 @@
-import Image from 'next/image';
-import Link from 'next/link';
 import { checkedLabel } from '../lib/atlas';
 import { atlas } from '../lib/atlas-data';
 import {
@@ -11,6 +9,7 @@ import {
   summary,
 } from '../lib/site';
 import Explorer from '../components/atlas/Explorer';
+import { SiteFooter, SiteHeader } from '../components/atlas/SiteChrome';
 import { Meter } from '../components/atlas/Pills';
 import NewsletterSubscription from '../components/NewsletterSubscription';
 import { BackToTopButton } from '../components/BackToTopButton';
@@ -41,7 +40,7 @@ function StructuredData() {
         '@type': 'Dataset',
         '@id': `${SITE_URL}/#dataset`,
         name: SITE_NAME,
-        description: `${SITE_DESCRIPTION} Covers ${items.length} AI services: ownership, legal entity, hosting provider and location, and AI model provider, with sources.`,
+        description: `${SITE_DESCRIPTION} Covers ${items.length} AI services: company and legal entity, hosting provider and location, and AI model provider, with sources.`,
         url: `${SITE_URL}/`,
         license: 'https://opensource.org/licenses/MIT',
         isAccessibleForFree: true,
@@ -118,22 +117,7 @@ export default function Home() {
   return (
     <div className="atlas">
       <StructuredData />
-      <header className="topbar">
-        <div className="wrap topbar-in">
-          <Link href="/" className="brand" aria-label="European AI Atlas home">
-            <Image src="/atlas-mark.svg" alt="" width={30} height={30} />
-            <span>European AI Atlas</span>
-          </Link>
-          <nav className="topnav" aria-label="Main">
-            <a href="#explore">Explore</a>
-            <a href="#method">How we check</a>
-            <a href="#newsletter">Newsletter</a>
-            <a href={REPO} target="_blank" rel="noopener noreferrer">
-              GitHub ↗
-            </a>
-          </nav>
-        </div>
-      </header>
+      <SiteHeader />
 
       <section className="hero">
         <div className="wrap hero-in">
@@ -149,10 +133,10 @@ export default function Home() {
               <span className="mark">actually</span> lives.
             </h1>
             <p className="lede">
-              Who owns each service, whose servers it runs on and whose AI reads
-              your text. We publish only what each company states in its own
-              documents, link the source, and say plainly when we haven&apos;t
-              found it yet.
+              Where the company is based, where your data is stored, and which
+              AI models it uses. Mostly from each company&apos;s own documents,
+              with links, and marked when we haven&apos;t found the information
+              yet.
             </p>
             <div className="hero-cta">
               <a className="btn pri lg" href="#explore">
@@ -243,11 +227,12 @@ export default function Home() {
             <p className="kicker">02</p>
             <h2>How we check</h2>
             <p>
-              We read each company&apos;s privacy policy, data processing
-              agreement, subprocessor list and trust pages. We only publish what
-              those documents state, with a link and the date we checked. We
-              don&apos;t guess from where a website&apos;s images load or which
-              CDN it uses.
+              We start with each company&apos;s privacy policy, data processing
+              agreement, subprocessor list and trust pages, and fill gaps from
+              its website, blog posts, press releases or news coverage. Every
+              fact links to its source with the date we checked, and the
+              evidence level shows how strong it is. We don&apos;t guess from
+              where a website&apos;s images load or which CDN it uses.
             </p>
             <p>
               <b>Fully European</b> appears only when three things are checked:
@@ -287,7 +272,8 @@ export default function Home() {
               <li>
                 <span className="evdot" style={{ background: 'var(--s2)' }} />
                 <span>
-                  <b>Company website.</b> Stated on a product or marketing page.
+                  <b>Company website or other sources.</b> Stated on a product
+                  page, in a blog post or press release, or in a news article.
                   Weaker, because it isn&apos;t contractual.
                 </span>
               </li>
@@ -295,8 +281,8 @@ export default function Home() {
                 <span className="evdot" style={{ background: 'var(--s0)' }} />
                 <span>
                   <b>Not found yet.</b> We couldn&apos;t find it in the
-                  company&apos;s public pages, or the page needs a browser to
-                  read. Companies can send us a correction.
+                  company&apos;s public pages yet. Companies can send us a
+                  correction.
                 </span>
               </li>
             </ul>
@@ -309,39 +295,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="footer">
-        <div className="wrap footer-in">
-          <div>
-            <p className="brand">
-              <Image src="/atlas-mark.svg" alt="" width={26} height={26} />
-              <span>European AI Atlas</span>
-            </p>
-            <p className="muted">
-              An open map of European AI. MIT licensed, contributions welcome.
-            </p>
-          </div>
-          <div className="footer-links">
-            <a href={REPO} target="_blank" rel="noopener noreferrer">
-              Contribute on GitHub
-            </a>
-            <a href="mailto:contact@aiatlas.eu">contact@aiatlas.eu</a>
-            <Link href="/privacy">Privacy</Link>
-          </div>
-        </div>
-        <div className="wrap footer-base">
-          <span>© {new Date().getFullYear()} AI Atlas</span>
-          <span>
-            Maintained by{' '}
-            <a
-              href="https://www.linkedin.com/in/elinfritiofsson"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Elin Fritiofsson
-            </a>
-          </span>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

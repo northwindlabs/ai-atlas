@@ -10,7 +10,7 @@ export const SITE_URL = (
 
 export const SITE_NAME = 'European AI Atlas';
 export const SITE_DESCRIPTION =
-  'European AI services, who owns them and where your data actually lives. Checked against each company’s own documents.';
+  'European AI services, where each company is based and where your data actually lives. Mostly from each company’s own documents, with sources.';
 export const REPO = 'https://github.com/northwindlabs/ai-atlas';
 
 export const listed = atlas.items.filter((i) => i.status === 'listed');
@@ -47,7 +47,7 @@ export function facts(i: Item) {
     isFullyEU(i) ? 'Fully European' : null,
     i.sov != null ? `Hosting: ${SOV[i.sov].t}` : null,
     i.location && !isUnk(i.location) ? `Data location: ${i.location}` : null,
-    `Owner: ${i.company || i.name}${hq ? `, based in ${hq}` : ''}, ${legalText(i)}`,
+    `Company: ${i.company || i.name}${hq ? `, based in ${hq}` : ''}, ${legalText(i)}`,
     `AI: ${ai}${i.ai?.t && i.ai.t !== 'Not named' ? ` (${i.ai.t})` : ''}`,
   ];
   return parts.filter(Boolean).join('. ') + '.';
