@@ -35,22 +35,33 @@ body:
       label: Category
       description: Which category fits this service best?
       options:
-        - Chat
-        - Assistants
-        - Audio
-        - Marketplace
-        - Coding
-        - Image
-        - Video
-        - Automation
-        - Customer Service AI
-        - Inference API
-        - Personalization
-        - Translation
-        - Education
-        - Analytics
-        - Infrastructure
         - AI Models
+        - Analytics
+        - Assistants
+        - Automation
+        - Chat
+        - Coding
+        - Customer service & voice agents
+        - Education
+        - Finance & compliance
+        - HR & recruiting
+        - Healthcare
+        - Image
+        - Inference API
+        - Infrastructure
+        - Legal
+        - Machine Learning
+        - Manufacturing
+        - Marketing
+        - Marketplace
+        - Meetings & transcription
+        - Music & sound
+        - Personalization
+        - Productivity
+        - Retrieval
+        - Translation
+        - Video
+        - Voice & speech
         - Other (please specify in description)
     validations:
       required: true

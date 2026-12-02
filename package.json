@@ -3,12 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build",
+    "dev": "next dev -H localhost --turbopack",
+    "build": "node scripts/check-data.mjs && next build",
     "start": "next start",
     "lint": "next lint",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "check:data": "node scripts/check-data.mjs"
   },
   "dependencies": {
     "next": "15.2.3",

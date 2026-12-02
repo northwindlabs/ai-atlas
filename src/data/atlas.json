@@ -1,0 +1,2861 @@
+{
+  "categories": {
+    "models": "AI Models",
+    "analytics": "Analytics",
+    "assistants": "Assistants",
+    "automation": "Automation",
+    "chat": "Chat",
+    "coding": "Coding",
+    "enterprise": "Customer service & voice agents",
+    "education": "Education",
+    "finance": "Finance & compliance",
+    "hr": "HR & recruiting",
+    "healthcare": "Healthcare",
+    "image": "Image",
+    "inference": "Inference API",
+    "infrastructure": "Infrastructure",
+    "legal": "Legal",
+    "machine-learning": "Machine Learning",
+    "manufacturing": "Manufacturing",
+    "marketing": "Marketing",
+    "marketplace": "Marketplace",
+    "meetings": "Meetings & transcription",
+    "music": "Music & sound",
+    "personalization": "Personalization",
+    "productivity": "Productivity",
+    "retrieval": "Retrieval",
+    "translation": "Translation",
+    "video": "Video",
+    "voice": "Voice & speech",
+    "review": "Watch list & rejected"
+  },
+  "items": [
+    {
+      "name": "Mistral Vibe",
+      "desc": "European large language model with state-of-the-art performance, available in multiple languages",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": null,
+      "link": "https://mistral.ai/",
+      "cats": ["chat", "coding"],
+      "provider": "Microsoft Azure (Sweden, Norway), Google Cloud (NL, BE; US for the US API), Mistral Compute (France), CoreWeave (EEA), Scaleway and OVH for Vibe Code Web",
+      "providerCountry": "mixed",
+      "location": "eu + some us (only for some features: the optional US API, image generation by Black Forest Labs Inc. and web search by Brave)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://help.mistral.ai/en/articles/156206-when-using-mistral-ai-s-api-where-is-my-data-stored",
+        "https://opentermsarchive.org/en/memos/mistral-operates-usa-no-notification/",
+        "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe",
+        "https://venturebeat.com/technology/a-european-ai-challenger-goes-after-github-copilot-mistral-launches-vibe-2-0",
+        "https://trust.mistral.ai/subprocessors"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "Mistral's own models"
+      },
+      "company": "Mistral AI",
+      "specs": [
+        [
+          "Type",
+          "Chat and coding agent (Le Chat is now Mistral Vibe, with Vibe Code)"
+        ],
+        ["Works in", "Terminal (CLI), VS Code extension, web"],
+        ["Models", "Mistral's own; Devstral 2 for coding"],
+        ["Price", "Included in paid plans; Pro was $14.99/month in Jan 2026"]
+      ],
+      "about": "Mistral's AI assistant, renamed Mistral Vibe in August 2026. You use it for chat, research and work tasks, and its Vibe Code part writes and edits code from the terminal, VS Code or the web.",
+      "providerSplit": {
+        "eu": "Mistral Compute (Mistral's own; France); Scaleway and OVHcloud (French companies; for Vibe Code Web)",
+        "us": "Microsoft Azure (servers in Sweden and Norway); Google Cloud (servers in the Netherlands and Belgium); CoreWeave (servers in the EEA)"
+      }
+    },
+    {
+      "name": "LuzIA",
+      "desc": "Multilingual AI chat assistant accessible via WhatsApp and Telegram",
+      "country": "🇪🇸",
+      "hq": "🇪🇸",
+      "legal": null,
+      "link": "https://www.luzia.com",
+      "cats": ["chat"],
+      "provider": "Amazon Web Services",
+      "providerCountry": "🇺🇸",
+      "location": "eea",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://www.luzia.com/en/new/privacy"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "OpenAI, Stability AI"
+      }
+    },
+    {
+      "name": "IA tools - Infomaniak",
+      "desc": "Infomaniak is a hosting provider that offers a range of AI tools, including an AI chatbot, a text-to-speech service and image generation.",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": "🇨🇭",
+      "link": "https://www.infomaniak.com/en/hosting/ai-tools",
+      "cats": ["chat", "models"],
+      "provider": "Infomaniak (own data centres)",
+      "providerCountry": "🇨🇭",
+      "location": "ch",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://infomaniak.com/fr/hebergement/ai-tools",
+        "https://www.infomaniak.com/en/company"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Infomaniak, Geneva; majority shareholder is the Infomaniak Foundation",
+      "evidence": "website",
+      "ai": {
+        "c": "open",
+        "t": "Open models run in Infomaniak's Swiss data centres"
+      },
+      "fullyEuropean": {
+        "legalEntityProof": "https://www.infomaniak.com/en/company",
+        "hostingProof": "https://infomaniak.com/fr/hebergement/ai-tools",
+        "scope": "AI tools",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "name": "Omnifact",
+      "desc": "Privacy-first generative AI chat platform for businesses with GDPR compliance and on-premise options",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://omnifact.ai/",
+      "cats": ["chat"],
+      "provider": "Microsoft Azure (Frankfurt)",
+      "providerCountry": "🇺🇸",
+      "location": "de",
+      "selfHost": "yes (on-prem, air-gapped)",
+      "sov": 2,
+      "sources": ["https://omnifact.ai/dpa", "https://www.omnifact.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "choice",
+        "t": "You choose: OpenAI, Anthropic (US) or Mistral, STACKIT, Scaleway (EU); Azure/Vertex in EU regions"
+      },
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "Employee GPT",
+      "desc": "Swiss-hosted GDPR-compliant ChatGPT alternative. Personalized for your company.",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": null,
+      "link": "https://www.connectai.ch/employee-gpt",
+      "cats": ["chat"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "ch (storage), eu (AI)",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.connectai.ch/en/employee-gpt"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "'European servers', provider not named"
+      },
+      "company": "ConnectAI"
+    },
+    {
+      "name": "aineo",
+      "desc": "Swiss AI interface built for organisations. Your data does not leave Switzerland and is not processed by non-Swiss entities.",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": null,
+      "link": "https://www.aineo.swiss",
+      "cats": ["chat"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "ch",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.aineo.swiss"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "choice",
+        "t": "Open models hosted in Switzerland (Qwen, Apertus, Mistral…); optional OpenAI, Anthropic, Gemini"
+      }
+    },
+    {
+      "name": "ConnectAI",
+      "desc": "Sales and customer support assistant using RAG and multi-agent architecture for telecom companies",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": null,
+      "link": "https://connectai.ch",
+      "cats": ["assistants"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "ch (storage), eu (AI)",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.connectai.ch/en/employee-gpt"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "'European servers', provider not named"
+      },
+      "company": "ConnectAI"
+    },
+    {
+      "name": "Leexi",
+      "desc": "AI-powered notetaking assistant. Recordings, summaries, next steps and more.",
+      "country": "🇧🇪",
+      "hq": "🇧🇪",
+      "legal": null,
+      "link": "https://leexi.ai",
+      "cats": ["meetings"],
+      "provider": "AWS (France), Scaleway (France, storage)",
+      "providerCountry": "mixed",
+      "location": "fr / eu",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://www.leexi.ai/en/privacy-policy/",
+        "https://trust.leexi.ai/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "mixed",
+        "t": "Mistral (French company), Gladia (French company), Microsoft Azure (US company; processed in the EU), ElevenLabs (US company; processed in the EU)"
+      },
+      "providerSplit": {
+        "eu": "Scaleway (French company; data storage in France)",
+        "us": "AWS (US company; servers in France)"
+      }
+    },
+    {
+      "name": "SAP Joule Agents",
+      "desc": "AI agents that help automate business processes and provide intelligent assistance across SAP applications",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://www.sap.com/products/artificial-intelligence/ai-agents.html",
+      "cats": ["assistants"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": [
+        "https://www.sap.com/products/artificial-intelligence/ai-agents.html"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Frag Das PDF",
+      "desc": "AI research assistant PDF Chat, conduct AI-powered literature research across over 200 million scientific articles, and write texts efficiently with the smart AI editor",
+      "country": "🇦🇹",
+      "hq": "🇦🇹",
+      "legal": null,
+      "link": "https://www.fragdaspdf.de/",
+      "cats": ["assistants"],
+      "provider": "Vercel, Hetzner, Railway; AI via Microsoft Azure",
+      "providerCountry": "mixed",
+      "location": "eu (Frankfurt, Sweden Central)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://www.fragdaspdf.de/datenschutz"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Azure OpenAI (US company; processed in EU regions, mainly Sweden Central)"
+      },
+      "company": "FragDasPDF (Austria)"
+    },
+    {
+      "name": "Sanalabs",
+      "desc": "Enterprise AI assistant and learning platform from Swedish Sana Labs, now part of Workday",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://sanalabs.com/",
+      "cats": ["assistants"],
+      "provider": "Google Cloud (Ireland), Vespa.ai (Norway), Azure Search (Ireland)",
+      "providerCountry": "mixed",
+      "location": "eu + some us (AI: Anthropic, OpenAI, Recall)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://sanalabs.com/",
+        "https://newsroom.workday.com/2025-11-04-Workday-Completes-Acquisition-of-Sana",
+        "https://sanalabs.com/legal/privacy-notice/",
+        "https://sanalabs.com/download/legal/sana-ai-data-processing-agreement.pdf",
+        "https://sanalabs.com/download/legal/Sana-AI-Terms-of-Service.pdf"
+      ],
+      "status": "listed",
+      "labels": ["Owned by Workday (US)"],
+      "parent": "Sana Labs AB (559060-6579), owned by Workday Inc. (US) since 4 Nov 2025. Privacy notice (Apr 2026) names Workday as joint controller for integrated services.",
+      "evidence": "policy",
+      "ai": {
+        "c": "mixed",
+        "t": "Anthropic (US), OpenAI (EU/US), Gladia (France), Recall/Hyperdoc (US)"
+      }
+    },
+    {
+      "name": "LightOn",
+      "desc": "Enterprise LLM platform offering custom GenAI assistants and document Q&A with API integration",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://lighton.ai",
+      "cats": ["assistants"],
+      "provider": "Scaleway (managed private cloud) or on-prem",
+      "providerCountry": "🇫🇷",
+      "location": "fr",
+      "selfHost": "yes (on-prem)",
+      "sov": 3,
+      "sources": [
+        "https://dealroom.co/news/162387-lighton-launches-enterprise-ai-platform-on-scaleways-sovereign-cloud/",
+        "https://www.lighton.ai/private-sovereign-genai",
+        "https://en.wikipedia.org/wiki/LightOn"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "LightOn SA, listed on Euronext Paris (ALTAI)",
+      "evidence": "website",
+      "ai": {
+        "c": "choice",
+        "t": "LightOn's own models; customers can also choose Anthropic or OpenAI models"
+      },
+      "europeanOption": {
+        "why": "European setup available (Scaleway in France or on-premise), but customers can also choose Anthropic or OpenAI models.",
+        "proofUrls": [
+          "https://dealroom.co/news/162387-lighton-launches-enterprise-ai-platform-on-scaleways-sovereign-cloud/",
+          "https://www.lighton.ai/private-sovereign-genai",
+          "https://en.wikipedia.org/wiki/LightOn"
+        ],
+        "checked": "2026-12-01"
+      },
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "tl;dv",
+      "desc": "AI meeting assistant that summarizes meetings, writes follow-ups and syncs with CRM",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://tldv.io/",
+      "cats": ["meetings"],
+      "provider": "Google Cloud, Wasabi, Hetzner",
+      "providerCountry": "mixed",
+      "location": "de, fi + some us",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://tldv.io/privacy/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "AI hosting location selectable; some transcript parts may be processed in the US"
+      }
+    },
+    {
+      "name": "HALO AI",
+      "desc": "AI platform offering specialized agents for customer service, marketing automation, and operational tasks",
+      "country": "🇳🇱",
+      "hq": "🇳🇱",
+      "legal": null,
+      "link": "https://www.cm.com/halo/",
+      "cats": ["assistants"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.cm.com/halo/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "TextCortex",
+      "desc": "Enterprise platform for creating custom AI agents that connect with company data and handle complex tasks using your knowledge base",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://textcortex.com/",
+      "cats": ["assistants"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "yes (on-prem, single-tenant)",
+      "sov": 0,
+      "sources": ["https://textcortex.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "KB-Whisper",
+      "desc": "Swedish National Library's speech recognition models trained on 50,000+ hours of Swedish speech data",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": null,
+      "link": "https://huggingface.co/collections/KBLab/kb-whisper-67af9eafb24da903b63cc4aa",
+      "cats": ["voice"],
+      "provider": "Self-hosted (open model on Hugging Face)",
+      "providerCountry": "—",
+      "location": "wherever you run it",
+      "selfHost": "yes",
+      "sov": 3,
+      "sources": [
+        "https://huggingface.co/collections/KBLab/kb-whisper-67af9eafb24da903b63cc4aa"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "Open model you run yourself"
+      },
+      "hostOptions": ["open-model"]
+    },
+    {
+      "name": "AIVA",
+      "desc": "AI music composer generating original soundtracks for games, films, and commercials",
+      "country": "🇱🇺",
+      "hq": "🇱🇺",
+      "legal": null,
+      "link": "https://aiva.ai/",
+      "cats": ["music"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://aiva.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Respeecher",
+      "desc": "Voice cloning and speech-to-speech AI for high-fidelity voice conversion",
+      "country": "🇺🇦",
+      "hq": "🇺🇦",
+      "legal": null,
+      "link": "https://respeecher.com/",
+      "cats": ["voice"],
+      "provider": "Replit, CoreWeave, Cloudflare (for the Voice Assistant)",
+      "providerCountry": "🇺🇸",
+      "location": "us",
+      "selfHost": "no",
+      "sov": 1,
+      "sources": ["https://www.respeecher.com/privacy-policy"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Own models; US company (Respeecher Inc.)"
+      }
+    },
+    {
+      "name": "Endel",
+      "desc": "Generative soundscape and music app focused on wellness and productivity",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://endel.io/",
+      "cats": ["music"],
+      "provider": "Amazon Web Services (AWS EMEA SARL, Luxembourg entity)",
+      "providerCountry": "🇺🇸",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://endel.io/privacy-policy"],
+      "status": "listed",
+      "labels": [],
+      "parent": "Endel Sound GmbH, Berlin",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Klang.ai",
+      "desc": "Audio transcription of interviews & meeting notes",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": null,
+      "link": "https://klang.ai",
+      "cats": ["meetings"],
+      "provider": "Scaleway",
+      "providerCountry": "🇫🇷",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://app.klang.ai/info/privacy.html"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "mixed",
+        "t": "Scaleway, Mistral, Berget, Opper (European companies), Microsoft Azure and AWS Bedrock (US companies; processed in the EU), ElevenLabs (US company)"
+      },
+      "about": "Records and transcribes meetings and creates summaries and notes, with a choice of mostly European AI providers. Aimed at Swedish and European teams."
+    },
+    {
+      "name": "Schweizerdeutsch Übersetzer App",
+      "desc": "Swiss German audio and video transcription. Use mobile app for offline meetings & interviews or web app for online-talks!",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": "🇨🇭",
+      "link": "https://schweizerdeutsch-uebersetzen.ch/",
+      "cats": ["meetings"],
+      "provider": "Infomaniak Network SA (cloud storage)",
+      "providerCountry": "🇨🇭",
+      "location": "ch",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://schweizerdeutsch-uebersetzen.ch/",
+        "https://schweizerdeutsch-uebersetzen.ch/datenschutz/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Florian Gyger Software GmbH, Lenzburg",
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "'Swiss companies with no US connection'"
+      },
+      "fullyEuropean": {
+        "legalEntityProof": "https://schweizerdeutsch-uebersetzen.ch/datenschutz/",
+        "hostingProof": "https://schweizerdeutsch-uebersetzen.ch/datenschutz/",
+        "scope": "Transcription data; website and analytics use US tools",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "name": "Töggl",
+      "desc": "Transcription service for all Swiss languages and dialects",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": "🇨🇭",
+      "link": "https://töggl.ch",
+      "cats": ["meetings"],
+      "provider": "recapp IT",
+      "providerCountry": "🇨🇭",
+      "location": "ch",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://xn--tggl-5qa.ch",
+        "https://xn--tggl-5qa.ch/wp-content/uploads/2026/09/260911_Datenschutzerklaerung_toeggl-1.pdf"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "recapp IT AG, Visp",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Good Tape",
+      "desc": "Fast, secure, accurate, and GDPR-compliant AI transcription tool based in Copenhagen",
+      "country": "🇩🇰",
+      "hq": "🇩🇰",
+      "legal": null,
+      "link": "https://goodtape.io",
+      "cats": ["meetings"],
+      "provider": "Google, Azure, Supabase, Scaleway, MongoDB (all EU regions)",
+      "providerCountry": "mixed",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://goodtape.io/data-subprocessors/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Google and Microsoft Azure transcription (US companies; processed in EU regions)"
+      }
+    },
+    {
+      "name": "Hugging Face",
+      "desc": "Europe's leading AI model hub where researchers and developers share, discover and collaborate on models and datasets",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇺🇸",
+      "link": "https://huggingface.co/",
+      "cats": ["marketplace", "inference"],
+      "provider": "Not named",
+      "providerCountry": "🇺🇸 (entity)",
+      "location": "us (default); eu on Team/Enterprise",
+      "selfHost": "yes (open models)",
+      "sov": 1,
+      "sources": [
+        "https://huggingface.co/docs/hub/storage-regions",
+        "https://huggingface.co/terms-of-service",
+        "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
+        "https://www.mlex.com/mlex/articles/2528556/nvidia-may-seek-eu-review-of-hugging-face-deal-amid-european-filing-uncertainty"
+      ],
+      "status": "listed",
+      "labels": ["Pending acquisition by Nvidia (US)"],
+      "parent": "Hugging Face, Inc. (Delaware); Nvidia agreed to acquire it for $12.9B in Sept 2026, not yet closed",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "hostOptions": ["open-model"]
+    },
+    {
+      "name": "Lovable",
+      "desc": "Automated app creation and coding. Describe what you want to build in natural language.",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇺🇸",
+      "link": "https://lovable.dev/",
+      "cats": ["coding"],
+      "provider": "Google Cloud (EU), AWS (Ireland, UK), Azure AI (EU and US), Supabase (EU), Cloudflare",
+      "providerCountry": "mixed",
+      "location": "eu + some us (Anthropic, GitHub, Browserbase in the US)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://docs.lovable.dev/features/eu-inference",
+        "https://lovable.dev/subprocessors",
+        "https://lovable.dev/blog/two-years-of-lovable",
+        "https://thenextweb.com/news/lovable-400m-series-c-13-3bn-scaleup-europe-fund",
+        "https://trust.lovable.dev/subprocessors"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Anthropic (US company), Google Vertex, Azure AI Foundry and AWS Bedrock (US companies)"
+      },
+      "specs": [
+        ["Type", "Builds full apps from a description"],
+        ["Works in", "Browser"],
+        ["Hosting of your app", "Lovable hosts it (SSL and backend included)"],
+        ["Price", "Not checked"]
+      ],
+      "about": "Build a working web app by describing it in plain language. Lovable writes the code and also hosts the finished app, so non-developers can launch products without a separate setup."
+    },
+    {
+      "name": "Poolside",
+      "desc": "Advanced AI coding assistant with custom models that can be fine-tuned on your codebase and deployed in your environment",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "unverified",
+      "link": "https://poolside.ai/",
+      "cats": ["coding"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "Not confirmed by Poolside's own documents yet",
+      "sov": 0,
+      "sources": ["https://www.wikiwand.com/en/articles/Poolside_AI"],
+      "status": "listed",
+      "labels": [],
+      "parent": "Founded in the US, moved HQ to Paris in Aug 2024; legal entity not confirmed",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "specs": [
+        ["Type", "Coding assistant with its own models"],
+        [
+          "Works in",
+          "Deployed in your environment, fine-tuned on your code (per current Atlas text; not re-checked)"
+        ],
+        ["Price", "Not checked"]
+      ]
+    },
+    {
+      "name": "Databutton",
+      "desc": "AI developer leveraging a reasoning AI agent to help build and deploy applications",
+      "country": "🇳🇴",
+      "hq": "🇳🇴",
+      "legal": null,
+      "link": "https://databutton.com/",
+      "cats": ["coding"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://riff.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Photoroom",
+      "desc": "French AI tool that automatically removes backgrounds, edits product photos, and creates studio-quality images",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://www.photoroom.com/",
+      "cats": ["image"],
+      "provider": "Google Cloud, AWS, Cloudflare",
+      "providerCountry": "🇺🇸",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 1,
+      "sources": [
+        "https://www.photoroom.com/",
+        "https://www.photoroom.com/legal/privacy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Photoroom SAS, Paris",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Stability AI",
+      "desc": "Generative AI company known for Stable Diffusion, a powerful open-source text-to-image model",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": null,
+      "link": "https://stability.ai/",
+      "cats": ["image"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "yes (self-hosted models)",
+      "sov": 0,
+      "sources": ["https://stability.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "hostOptions": ["open-model"]
+    },
+    {
+      "name": "Pollinations.ai",
+      "desc": "Open-source generative media platform offering text and image generation APIs",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://pollinations.ai/",
+      "cats": ["image"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://pollinations.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Aive",
+      "desc": "European AI video creation platform that transforms content into engaging videos with automated editing and optimization",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": null,
+      "link": "https://aive.com/",
+      "cats": ["video"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "eu/eea prioritised",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.aive.com/fr/entreprise/securite-confiance/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Synthesia",
+      "desc": "London-based platform for creating professional videos with AI avatars and voiceovers in 140+ languages without filming",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": null,
+      "link": "https://www.synthesia.io/",
+      "cats": ["video"],
+      "provider": "Amazon Web Services",
+      "providerCountry": "🇺🇸",
+      "location": "ie (backups ie + de)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://security.synthesia.io/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "about": "Create training and business videos with AI avatars and voiceovers in more than 140 languages, without cameras or actors. You type a script and get a finished video."
+    },
+    {
+      "name": "Reface",
+      "desc": "AI face-swapping mobile app generating viral videos and GIFs with realistic face replacement",
+      "country": "🇺🇦",
+      "hq": "🇺🇦",
+      "legal": "🇺🇸",
+      "link": "https://reface.ai/",
+      "cats": ["video"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "worldwide, including the US",
+      "selfHost": "no",
+      "sov": 1,
+      "sources": [
+        "https://reface.ai/privacy",
+        "https://docs.google.com/document/d/e/2PACX-1vSq_1KG9Gjswtm9OM26qyAPgMqHtrnZJCEFJxkHMW2RHS_qqxKs5KTAZWMjwCqMLQ/pub?embedded=true"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Neocortext Inc (d/b/a Reface) is the controller",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Flawless AI",
+      "desc": "AI filmmaking tools for visual dubbing and video editing with seamless lip-sync technology",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": null,
+      "link": "https://flawlessai.com/",
+      "cats": ["video"],
+      "provider": "Amazon Web Services",
+      "providerCountry": "🇺🇸",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://flawlessai.com/data-security"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Alugha",
+      "desc": "Transcribe, translate, voiceover, and host your videos with AI",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://alugha.com",
+      "cats": ["video"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://alugha.com/cms/privacy/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Rossum",
+      "desc": "AI Document Processing For Transactional Workflows",
+      "country": "🇨🇿",
+      "hq": "🇨🇿",
+      "legal": null,
+      "link": "https://rossum.ai/",
+      "cats": ["automation"],
+      "provider": "Amazon Web Services",
+      "providerCountry": "🇺🇸",
+      "location": "eu (Frankfurt, Ireland) or us/jp, customer choice",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://rossum.ai/intelligent-document-processing/security-and-trust/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "hostOptions": ["region"]
+    },
+    {
+      "name": "Everseen",
+      "desc": "Vision AI platform for retail with solutions for loss prevention, inventory management, and customer experience optimization",
+      "country": "🇮🇪",
+      "hq": "🇮🇪",
+      "legal": null,
+      "link": "https://everseen.ai/applications/",
+      "cats": ["automation"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "unknown",
+      "sov": 0,
+      "sources": [],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "none",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "n8n",
+      "desc": "Open-source workflow automation platform with AI capabilities for technical teams to build, run and iterate on workflows",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://n8n.io/",
+      "cats": ["automation"],
+      "provider": "Microsoft Azure (n8n Cloud)",
+      "providerCountry": "🇺🇸",
+      "location": "eu",
+      "selfHost": "yes (self-host, open source)",
+      "sov": 2,
+      "sources": ["https://n8n.io/legal/security/", "https://n8n.io/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "about": "A workflow automation tool where you connect apps and AI models in visual flows. You can use n8n's cloud or run it on your own servers, as it's open source.",
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "sipgate AI Assist",
+      "desc": "sipgate AI is a fully featured, AI-powered phone system that automatically summarizes calls, identifies key topics, and generates actionable tasks to streamline business communication.",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://www.sipgate.de/assist",
+      "cats": ["enterprise"],
+      "provider": "Data centres in Frankfurt and Düsseldorf (ownership not stated); AI via Azure OpenAI",
+      "providerCountry": "mixed",
+      "location": "de (AI: europe)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://www.sipgate.de/assist"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "us",
+        "t": "Azure OpenAI (US company; processed in Europe)"
+      }
+    },
+    {
+      "name": "Ebbot",
+      "desc": "AI chatbot platform for automated customer support",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": null,
+      "link": "https://www.ebbot.com",
+      "cats": ["enterprise"],
+      "provider": "Google Cloud (Finland), OVHcloud (France)",
+      "providerCountry": "mixed",
+      "location": "fi, fr",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://trust.ebbot.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named (Azure in Ireland for optional live translation)"
+      },
+      "about": "A platform for building AI chatbots and assistants for customer service, which answer customers on websites and other channels and hand over to human agents when needed."
+    },
+    {
+      "name": "PolyAI",
+      "desc": "Conversational AI platform for call centers and customer service with human-like voice assistants",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": null,
+      "link": "https://poly.ai/",
+      "cats": ["enterprise"],
+      "provider": "Amazon Web Services",
+      "providerCountry": "🇺🇸",
+      "location": "us, uk, eu or apac; no cross-region transfer",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://poly.ai/security", "https://poly.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "hostOptions": ["region"]
+    },
+    {
+      "name": "Cognigy",
+      "desc": "Enterprise conversational AI platform for creating AI agents that automate customer service",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://cognigy.com/",
+      "cats": ["enterprise"],
+      "provider": "Microsoft Azure, Amazon Web Services",
+      "providerCountry": "🇺🇸",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://trust.cognigy.com/",
+        "https://www.nasdaq.com/press-release/nice-closes-acquisition-cognigy-transforming-customer-experience-best-class-data",
+        "https://cognigy.com/"
+      ],
+      "status": "listed",
+      "labels": ["Owned by NiCE"],
+      "parent": "NiCE Ltd (Israel, Nasdaq-listed); acquisition closed 2025",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Boost.ai",
+      "desc": "No-code chatbot platform enabling enterprises to create virtual agents for customer support",
+      "country": "🇳🇴",
+      "hq": "🇳🇴",
+      "legal": null,
+      "link": "https://boost.ai/",
+      "cats": ["enterprise"],
+      "provider": "Amazon Web Services",
+      "providerCountry": "🇺🇸",
+      "location": "ie (backup de) for EU/EEA customers",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://trustcenter.boost.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Parloa",
+      "desc": "AI contact center platform using large language models to automate customer interactions",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://parloa.com/",
+      "cats": ["enterprise"],
+      "provider": "'Major cloud provider' (subprocessors incl. Google, Microsoft)",
+      "providerCountry": "🇺🇸 (likely)",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://trust.parloa.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Scaleway",
+      "desc": "EU-hosted inference platform offering both multi-tenant API endpoints and dedicated GPU deployments",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://www.scaleway.com/en/generative-apis/",
+      "cats": ["inference"],
+      "provider": "Scaleway",
+      "providerCountry": "🇫🇷",
+      "location": "fr (Paris)",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://www.scaleway.com/en/generative-apis/",
+        "https://app.klang.ai/info/privacy.html"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Scaleway SAS, France",
+      "evidence": "website",
+      "ai": {
+        "c": "open",
+        "t": "Open models in Scaleway's Paris data centre"
+      },
+      "about": "A French cloud provider whose Generative APIs let developers run open AI models from a data centre in Paris, as a European alternative to US cloud AI services.",
+      "fullyEuropean": {
+        "legalEntityProof": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+        "hostingProof": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+        "scope": "Serverless Generative APIs (Paris, OPCORE)",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "name": "IONOS Cloud AI Model Hub",
+      "desc": "OpenAI-compatible REST API for LLMs, text-to-image, and embeddings, hosted in German data centers with GDPR compliance",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇺🇸",
+      "link": "https://cloud.ionos.com/managed/ai-model-hub",
+      "cats": ["inference"],
+      "provider": "IONOS Cloud data centres",
+      "providerCountry": "🇩🇪",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": ["https://cloud.ionos.com/managed/ai-model-hub"],
+      "status": "listed",
+      "labels": [],
+      "parent": "The linked page is operated by IONOS Cloud USA Inc. (US subsidiary); the parent company, IONOS SE, is German.",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Mistral AI",
+      "desc": "Open-weight Large Language Models with self-hosting options and cloud provider partnerships",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": null,
+      "link": "https://mistral.ai",
+      "cats": ["inference", "models"],
+      "provider": "Microsoft Azure (Sweden, Norway), Google Cloud (NL, BE; US for the US API), Mistral Compute (France), CoreWeave (EEA), Scaleway and OVH for Vibe Code Web",
+      "providerCountry": "mixed",
+      "location": "eu + some us (only for some features: the optional US API, image generation by Black Forest Labs Inc. and web search by Brave)",
+      "selfHost": "yes (open-weight models)",
+      "sov": 2,
+      "sources": [
+        "https://help.mistral.ai/en/articles/156206-when-using-mistral-ai-s-api-where-is-my-data-stored",
+        "https://opentermsarchive.org/en/memos/mistral-operates-usa-no-notification/",
+        "https://complexdiscovery.com/mistrals-cfo-tells-slush-companies-need-to-own-and-control-their-ai-as-anthropic-heads-to-nasdaq/",
+        "https://trust.mistral.ai/subprocessors"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "Mistral's own models"
+      },
+      "company": "Mistral AI",
+      "providerSplit": {
+        "eu": "Mistral Compute (Mistral's own; France); Scaleway and OVHcloud (French companies; for Vibe Code Web)",
+        "us": "Microsoft Azure (servers in Sweden and Norway); Google Cloud (servers in the Netherlands and Belgium); CoreWeave (servers in the EEA)"
+      },
+      "hostOptions": ["open-model"]
+    },
+    {
+      "name": "Berget AI",
+      "desc": "Serverless and dedicated AI inference with self-hosting options. Includes an AI app deployment platform.",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://berget.ai/",
+      "cats": ["inference"],
+      "provider": "Own hardware",
+      "providerCountry": "🇸🇪",
+      "location": "se",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://berget.ai/about",
+        "https://tech.eu/2026/02/02/swedish-startup-berget-ai-lands-2-1m-as-demand-grows-for-sovereign-ai-in-europe/",
+        "https://berget.ai/en/terms"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Berget AI AB (559504-7522), Stockholm; Swedish law",
+      "evidence": "website",
+      "ai": {
+        "c": "open",
+        "t": "Open models on Berget's own hardware"
+      },
+      "company": "Berget AI AB",
+      "about": "An API for running open AI models, either shared (serverless) or on dedicated capacity. Developers and companies use it instead of OpenAI-style APIs when they want models to run on Swedish servers that Berget owns.",
+      "fullyEuropean": {
+        "legalEntityProof": "https://berget.ai/en/terms",
+        "hostingProof": "https://berget.ai/about",
+        "scope": "AI inference API",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "name": "Melious",
+      "desc": "One API for open AI models (DeepSeek, Qwen, GLM, Kimi, Gemma, Mistral and more), run by European inference partners",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://melious.ai/",
+      "cats": ["inference"],
+      "provider": "European inference partners, incl. Berget, Scaleway, IONOS, OVHcloud and DataCrunch (Verda)",
+      "providerCountry": "🇪🇺",
+      "location": "eu (DE, FR, SE, FI, IT, LU, IE)",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://melious.ai/about",
+        "https://melious.ai/legal/legal-notice",
+        "https://melious.ai/legal/dpa",
+        "https://melious.ai/legal/privacy",
+        "https://melious.ai/models"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Melious AI GmbH (HRB 111794, Amtsgericht Saarbrücken), Saarbrücken",
+      "company": "Melious AI GmbH",
+      "evidence": "policy",
+      "ai": {
+        "c": "open",
+        "t": "Open models (e.g. DeepSeek, Qwen, GLM, Kimi, Gemma, GPT-OSS, Mistral, Apertus) run by European partners"
+      },
+      "about": "A German platform that gives developers one OpenAI- and Anthropic-compatible API to about 40 open AI models. Melious has no data centres of its own: requests run on a network of European inference partners, and if one location fails, traffic moves to another one in Europe. Customers include Ecosia. Its data processing agreement promises zero data retention on Melious's own servers and on the partners it marks; prompt caching is offered.",
+      "specs": [
+        ["Type", "Inference API"],
+        ["Compatible with", "OpenAI and Anthropic APIs"],
+        [
+          "Models",
+          "About 40 open models, incl. text, code, embeddings, speech and image"
+        ],
+        [
+          "Price",
+          "Pay as you go in EUR per million tokens; coding subscriptions for businesses"
+        ]
+      ],
+      "fullyEuropean": {
+        "legalEntityProof": "https://melious.ai/legal/legal-notice",
+        "hostingProof": "https://melious.ai/legal/dpa",
+        "scope": "Inference API (subprocessors listed in the DPA)",
+        "checked": "2026-12-02"
+      }
+    },
+    {
+      "name": "Nebius AI Studio",
+      "desc": "Hosted inference platform for open-source LLMs and vision models with REST API and usage-based pricing",
+      "country": "🇳🇱",
+      "hq": "🇳🇱",
+      "legal": "🇳🇱",
+      "link": "https://nebius.com",
+      "cats": ["inference"],
+      "provider": "Nebius",
+      "providerCountry": "🇳🇱",
+      "location": "eu (FI, ES, FR), uk, us, il, is: customer choice",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://docs.nebius.com/overview/regions.md",
+        "https://nebius.com"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Nebius B.V. (site footer)",
+      "evidence": "policy",
+      "ai": {
+        "c": "open",
+        "t": "Open models on Nebius infrastructure (EU region)"
+      },
+      "europeanOption": {
+        "why": "Has EU regions, but also US, UK and Israeli ones; no proof that AI Studio stays in the EU by default.",
+        "proofUrls": [
+          "https://docs.nebius.com/overview/regions.md",
+          "https://nebius.com"
+        ],
+        "checked": "2026-12-01"
+      },
+      "hostOptions": ["region"]
+    },
+    {
+      "name": "OVHcloud AI Endpoints",
+      "desc": "Serverless AI endpoints for LLMs, Speech-to-Text, Translation, and Computer Vision models",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": null,
+      "link": "https://labs.ovhcloud.com/en/ai-endpoints/",
+      "cats": ["inference"],
+      "provider": "OVHcloud",
+      "providerCountry": "🇫🇷",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": [],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "none",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "company": "OVHcloud"
+    },
+    {
+      "name": "Eden AI",
+      "desc": "Unified API platform providing access to 100+ AI models. Includes monitoring tools and a workflow builder.",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": null,
+      "link": "https://www.edenai.co/",
+      "cats": ["inference"],
+      "provider": "Eden AI (Paris workspace) routing to third-party models",
+      "providerCountry": "mixed",
+      "location": "eu (Paris) default; us on contract",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://www.edenai.co/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "choice",
+        "t": "Routes to many providers; EU endpoint refuses non-EU models"
+      },
+      "hostOptions": ["region"]
+    },
+    {
+      "name": "Recombee",
+      "desc": "AI powered recommender as a service",
+      "country": "🇨🇿",
+      "hq": "🇨🇿",
+      "legal": null,
+      "link": "https://www.recombee.com/",
+      "cats": ["personalization"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "global; eu-west region available",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.recombee.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Rek.ai",
+      "desc": "AI-driven website content personalization engine",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://rek.ai",
+      "cats": ["personalization"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://rek.ai"],
+      "status": "listed",
+      "labels": [],
+      "parent": "Sandskogen AI Aktiebolag, Stockholm",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Oscar Stories",
+      "desc": "Create personalized stories for children",
+      "country": "🇦🇹",
+      "hq": "🇦🇹",
+      "legal": null,
+      "link": "https://oscarstories.com/",
+      "cats": ["personalization"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://oscarstories.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Lingvanex",
+      "desc": "On-premise machine translation, translation API and speech recognition with 100+ languages",
+      "country": "🇨🇾",
+      "hq": "🇨🇾",
+      "legal": null,
+      "link": "https://lingvanex.com/",
+      "cats": ["translation"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "yes (on-prem translation and speech)",
+      "sov": 0,
+      "sources": ["https://lingvanex.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "DeepL",
+      "desc": "AI-powered translation with human-like accuracy and fluency",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://www.deepl.com",
+      "cats": ["translation"],
+      "provider": "Own servers in European data centres + AWS",
+      "providerCountry": "mixed",
+      "location": "eu + us/apac possible by default",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://support.deepl.com/hc/en-us/articles/26380849099932"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "DeepL's own models"
+      },
+      "about": "Translation of text and whole documents, plus writing help, built on DeepL's own AI models. Widely used by businesses that need accurate translations between European languages."
+    },
+    {
+      "name": "Fair Text",
+      "desc": "AI-powered simplification of complex German texts for clear and accessible communication",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://fair-text.com",
+      "cats": ["translation"],
+      "provider": "IONOS SE",
+      "providerCountry": "🇩🇪",
+      "location": "de",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": ["https://fair-text.com", "https://fair-text.com/datenschutz"],
+      "status": "listed",
+      "labels": [],
+      "parent": "laizee.ai GmbH, Herzogenrath",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "TRIADE-COPILOT",
+      "desc": "TRIADE-COPILOT is an AI assistant for schools that simplifies time-consuming tasks for teachers and enhance student learning at home.",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": null,
+      "link": "https://triade-educ.org/fr/",
+      "cats": ["education"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://triade-educ.org/fr/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Pladdra",
+      "desc": "AI-powered education platform with age-specific preprompts, interactive lessons, personal prompt libraries & RAG.",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://pladdra.com/",
+      "cats": ["education"],
+      "provider": "Microsoft, Aixia, AWS (all in Sweden)",
+      "providerCountry": "mixed",
+      "location": "se + some us (AI: OpenAI, Google, Groq, Anthropic, Perplexity, Fireworks outside EU/EEA)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://app.pladdra.com/",
+        "https://app.pladdra.com/legal/privacy.pdf"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Pladdra AB (559535-9232)",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "OpenAI, Google, Groq, Anthropic, Perplexity, Fireworks (outside EU/EEA)"
+      }
+    },
+    {
+      "name": "Gradr",
+      "desc": "A holistic educational AI solution for schools to generate exams, grade and analyze progress",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": null,
+      "link": "https://gradr.se/",
+      "cats": ["education"],
+      "provider": "Hetzner (Finland) + Azure OpenAI EU data zone",
+      "providerCountry": "mixed",
+      "location": "fi / eu",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://gradr.se/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "us",
+        "t": "Azure OpenAI (US company; processed in the EU data zone)"
+      }
+    },
+    {
+      "name": "Langoflow",
+      "desc": "AI-driven platform that strengthens students' writing development by providing immediate, pedagogical feedback aligned with curriculum",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": null,
+      "link": "https://langoflow.ai/english",
+      "cats": ["education"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://langoflow.ai/english"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Mizou",
+      "desc": "AI chatbot for education and training",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": null,
+      "link": "https://mizou.com/",
+      "cats": ["education"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://mizou.com/"],
+      "status": "listed",
+      "labels": ["Part of MeltingSpot"],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "thesify",
+      "desc": "Responsible academic writing for students and researchers.",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": null,
+      "link": "https://thesify.ai/",
+      "cats": ["education"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://thesify.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "us",
+        "t": "OpenAI and Anthropic"
+      }
+    },
+    {
+      "name": "Acemate",
+      "desc": "AI teaching platform that empowers universities to provide personalized learning at scale",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://www.acemate.ai/en/educators",
+      "cats": ["education"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": [
+        "https://www.acemate.ai/en/educators",
+        "https://acemate.ai/en/imprint",
+        "https://acemate.ai/en/legal"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "acemate UG (haftungsbeschränkt), Berlin (HRB 267108 B)",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Intellipaper.ai",
+      "desc": "AI study assistant to chat with documents, summarize & translate content, and search 200M+ papers — all in one app.",
+      "country": "🇦🇹",
+      "hq": "🇦🇹",
+      "legal": null,
+      "link": "https://intellipaper.ai/",
+      "cats": ["education"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://intellipaper.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "us",
+        "t": "GPT-4o, GPT-4o-mini"
+      },
+      "company": "FragDasPDF (Austria)"
+    },
+    {
+      "name": "Norna",
+      "desc": "AI-powered analytics platform for the fashion industry.",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": null,
+      "link": "https://norna.ai",
+      "cats": ["analytics"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://norna.ai"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Airon",
+      "desc": "Private bare-metal AI infrastructure with NVIDIA GPUs, offering non-shared compute resources in European data centers",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://airon.ai",
+      "cats": ["infrastructure"],
+      "provider": "Own data centres and GPUs",
+      "providerCountry": "🇸🇪",
+      "location": "se",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": [
+        "https://airon.ai",
+        "https://www.mynewsdesk.com/se/airon/pressreleases/airon-secures-investment-from-meanings-capital-partners-to-accelerate-the-development-of-sovereign-european-ai-3455474"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Swedish company, 'European owned and financed' (entity name not stated); investor Meanings Capital Partners",
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "Infrastructure: you bring the models"
+      },
+      "fullyEuropean": {
+        "legalEntityProof": "https://www.mynewsdesk.com/se/airon/pressreleases/airon-secures-investment-from-meanings-capital-partners-to-accelerate-the-development-of-sovereign-european-ai-3455474",
+        "hostingProof": "https://airon.ai",
+        "scope": "AI infrastructure (exact legal entity name not published)",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "name": "Aleph Alpha",
+      "desc": "Sovereign AI research company developing advanced language models with focus on explainability and enterprise deployment",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://aleph-alpha.com",
+      "cats": ["models"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "unknown",
+      "sov": 0,
+      "sources": [
+        "https://aleph-alpha.com",
+        "https://en.wikipedia.org/wiki/Aleph_Alpha"
+      ],
+      "status": "listed",
+      "labels": ["Merging with Cohere"],
+      "parent": "Cohere (definitive merger agreement Sept 2026, pending regulatory approval; combined HQs Berlin and Toronto)",
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "Aleph Alpha's own models"
+      }
+    },
+    {
+      "name": "Ellamind",
+      "desc": "Research lab fine tuning large language models.",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://www.ellamind.com",
+      "cats": ["models"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "unknown",
+      "sov": 0,
+      "sources": ["https://www.ellamind.com"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "KNOWRON",
+      "desc": "AI assistant for industrial technicians providing instant access to manuals and troubleshooting guides",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://www.knowron.com/",
+      "cats": ["manufacturing"],
+      "provider": "Microsoft Azure + AWS",
+      "providerCountry": "🇺🇸",
+      "location": "de (Frankfurt)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": ["https://www.knowron.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Synthavo",
+      "desc": "AI-powered visual identification of machine spare parts using smartphone photos",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://www.synthavo.de/en/",
+      "cats": ["manufacturing"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "de",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": [
+        "https://www.synthavo.de/en/",
+        "https://www.synthavo.de/impressum/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "synthavo GmbH, Stuttgart (HRB 786347)",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Bowatt",
+      "desc": "AI platform for managing and analyzing customer specifications in industrial automation projects",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://www.bowatt.com/",
+      "cats": ["manufacturing"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "flexible hosting (unclear)",
+      "sov": 0,
+      "sources": ["https://www.bowatt.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Apheris",
+      "desc": "Enterprise platform for secure federated machine learning and analytics across distributed data sources without moving sensitive data.",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://www.apheris.com",
+      "cats": ["machine-learning"],
+      "provider": "Customer's own environment",
+      "providerCountry": "—",
+      "location": "wherever you run it",
+      "selfHost": "yes",
+      "sov": 3,
+      "sources": ["https://www.apheris.com"],
+      "status": "listed",
+      "labels": [],
+      "parent": "Apheris AI GmbH",
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "Runs in your own environment"
+      },
+      "europeanOption": {
+        "why": "Runs in the customer's own environment, so it's European only if you run it in Europe.",
+        "proofUrls": ["https://www.apheris.com"],
+        "checked": "2026-12-01"
+      },
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "AI Verse",
+      "desc": "Platform for creating high-quality annotated synthetic image datasets for training robust AI models.",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://ai-verse.com",
+      "cats": ["machine-learning"],
+      "provider": "Scaleway or on-prem",
+      "providerCountry": "🇫🇷",
+      "location": "fr",
+      "selfHost": "yes (on-prem)",
+      "sov": 3,
+      "sources": ["https://ai-verse.com", "https://ai-verse.com/legal/notice/"],
+      "status": "listed",
+      "labels": [],
+      "parent": "AI VERSE SAS, Biot (SIREN 879 981 983)",
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "Own generation pipeline on Scaleway or on-prem"
+      },
+      "fullyEuropean": {
+        "legalEntityProof": "https://ai-verse.com/legal/notice/",
+        "hostingProof": "https://ai-verse.com/trust/security-compliance/",
+        "scope": "Sovereign SaaS (on-premise is customer-run)",
+        "checked": "2026-12-01"
+      },
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "Retresco",
+      "desc": "Empowers businesses to automate and optimize content workflows with AI — boosting efficiency and driving profitability",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://www.retresco.de/en/",
+      "cats": ["marketing"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.retresco.de/en/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Neuroflash",
+      "desc": "Create, personalize and optimize marketing content in one AI platform",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": null,
+      "link": "https://neuroflash.com/",
+      "cats": ["marketing"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "de",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://neuroflash.com/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Spykio",
+      "desc": "Advanced RAG provider with contextual understanding technology for precise information retrieval",
+      "country": "🇧🇪",
+      "hq": "🇧🇪",
+      "legal": null,
+      "link": "https://spyk.io",
+      "cats": ["retrieval"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://spyk.io"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Vesalius.ai",
+      "desc": "AI assistant for healthcare providers that streamlines patient intake, consultation, and documentation",
+      "country": "🇧🇪",
+      "hq": "🇧🇪",
+      "legal": null,
+      "link": "https://www.vesalius.ai/",
+      "cats": ["healthcare"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": ["https://www.vesalius.ai/"],
+      "status": "listed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "elbic",
+      "desc": "European voice AI APIs: live speech-to-speech, text-to-speech in 24 languages, speech-to-text and noise removal",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://elbic.com/",
+      "cats": ["voice"],
+      "provider": "'EU Sovereign Cloud' (provider not named)",
+      "providerCountry": "unknown",
+      "location": "eu — EU Sovereign Cloud hosting for EU/EEA customers; content of standard TTS/STT requests deleted after processing (DPA)",
+      "selfHost": "partial",
+      "sov": 0,
+      "sources": [
+        "https://www.eu-startups.com/2026/11/yc-backed-elbic-raises-e2-7-million-to-keep-european-customer-calls-off-us-servers-with-sovereign-voice-ai/",
+        "https://elbic.com/",
+        "https://elbic.com/imprint"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "KugelAudio GmbH (Berlin). YC-backed, so a US holding entity is possible but unverified",
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "elbic's own voice models"
+      },
+      "about": "Voice AI building blocks for developers: live voice conversations, text-to-speech in 24 languages, speech-to-text and background-noise removal. Self-serve API keys with per-minute pricing.",
+      "hostOptions": ["selfhost-partly"]
+    },
+    {
+      "name": "nextesy",
+      "desc": "AI business software for Swiss SMEs and fiduciaries: accounting, payroll, CRM and invoicing handled by AI agents",
+      "country": "🇨🇭",
+      "hq": "🇨🇭",
+      "legal": "🇨🇭",
+      "link": "https://nextesy.com/",
+      "cats": ["productivity"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "ch — Company states all data is stored in Switzerland (self-declared, no data-centre details)",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": [
+        "https://nextesy.com/",
+        "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "nextesy AG, Zürich",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Permut",
+      "desc": "Conversational AI agents for customer service, lead qualification and marketing across web, WhatsApp, Instagram and email",
+      "country": "🇪🇸",
+      "hq": "🇪🇸",
+      "legal": "unverified",
+      "link": "https://permut.com/en",
+      "cats": ["enterprise"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown — GDPR, ISO 27001 and SOC 2 logos shown; hosting location not stated",
+      "selfHost": "unknown",
+      "sov": 0,
+      "sources": [
+        "https://tech.eu/2026/11/25/permut-raises-eur3m-to-turn-conversational-ai-into-a-revenue-driver-for-brands/",
+        "https://permut.com/en"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "unverified (terms page could not be read)",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Audun",
+      "desc": "AI-native collection of unpaid invoices, from first reminder to payment plan, with API and MCP server",
+      "country": "🇳🇴",
+      "hq": "🇳🇴",
+      "legal": "🇳🇴",
+      "link": "https://audun.co/",
+      "cats": ["finance"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "no",
+      "sov": 0,
+      "sources": [
+        "https://tech.eu/2026/11/26/audun-raises-3m-to-modernise-debt-collection-with-ai/",
+        "https://audun.co/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Audun Collection AS (org.nr. 937 848 293). YC-backed, so a US holding entity is possible but unverified",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "ElevenLabs",
+      "desc": "AI voice platform: text-to-speech, voice cloning, dubbing and voice agents",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": "🇺🇸",
+      "link": "https://elevenlabs.io/",
+      "cats": ["voice"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "us-default — Stored in the US by default. EU data residency is Enterprise-only and covers storage; processing can happen elsewhere unless Zero Retention Mode is used",
+      "selfHost": "no",
+      "sov": 1,
+      "sources": [
+        "https://elevenlabs.io/terms-of-use",
+        "https://elevenlabs.io/terms-of-use-eu",
+        "https://elevenlabs.io/docs/overview/administration/data-residency",
+        "https://en.wikipedia.org/wiki/ElevenLabs"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Eleven Labs Inc., New York (US-incorporated). Same contracting entity for EU/EEA/UK customers",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Own models; US company (Eleven Labs Inc.)"
+      }
+    },
+    {
+      "name": "Wilgot",
+      "desc": "Optimises product pages and feeds so brands get recommended by AI assistants like ChatGPT, Gemini and Perplexity",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://wilgot.ai",
+      "cats": ["marketing"],
+      "provider": "Google Cloud",
+      "providerCountry": "🇺🇸",
+      "location": "eu — Platform hosted in the EU on Google Cloud; several US subprocessors (e.g. Twilio SendGrid, Intercom) under SCCs/adequacy",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://tech.eu/2026/11/19/wilgot-raises-3m-in-seed-funding-to-help-brands-get-recommended-by-ai/",
+        "https://wilgot.ai/privacy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Wilgot AI AB (559499-3270), Stockholm",
+      "evidence": "policy",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "about": "Helps online brands improve their product data so AI assistants like ChatGPT, Gemini and Perplexity recommend their products. Customers include Daniel Wellington and J.Lindeberg."
+    },
+    {
+      "name": "NABU",
+      "desc": "Automates KYC and anti-money-laundering checks for banks, payment firms and funds",
+      "country": "🇧🇪",
+      "hq": "🇧🇪",
+      "legal": "unverified",
+      "link": "https://nabutech.eu",
+      "cats": ["finance"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "unknown",
+      "sov": 0,
+      "sources": [
+        "https://tech.eu/2026/11/17/nabu-secures-eur11m-to-bring-ai-automation-to-financial-compliance/",
+        "https://nabutech.eu/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "unverified (no legal entity on website)",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      }
+    },
+    {
+      "name": "Archer by hackajob",
+      "desc": "AI recruiting platform that sources, qualifies and introduces candidates",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": "🇬🇧",
+      "link": "https://hackajob.com",
+      "cats": ["hr"],
+      "provider": "AWS (Ireland); also UpCloud (Finland) and Railway (Netherlands)",
+      "providerCountry": "mixed",
+      "location": "eea + some us (AI and several tools in the US)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://hackajob.com/privacy-policy",
+        "https://trust.hackajob.com/subprocessors"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "hackajob Ltd, England (company no. 09279930)",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "OpenAI, Google Gemini, Anthropic, Cohere (US companies); Azure OpenAI (processed in Sweden); ElevenLabs and Deepgram for voice"
+      },
+      "providerSplit": {
+        "eu": "UpCloud (Finnish company)",
+        "us": "AWS (US company; servers in Ireland); Railway (US company; servers in the Netherlands)"
+      }
+    },
+    {
+      "name": "VIA HealthTech",
+      "desc": "AI session notes and psychological reports for psychotherapists",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://www.via-health.de/",
+      "cats": ["healthcare"],
+      "provider": "Amazon Web Services (per privacy policy)",
+      "providerCountry": "🇺🇸",
+      "location": "eu — Hosted on AWS (region not stated in privacy policy; Google says it runs on Google Cloud). AI via Azure and Google Cloud (EU/EEA only) and AWS Bedrock (Germany only). BSI C5 and ISO 27001.",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://cloud.google.com/blog/topics/startups/google-cloud-highlights-emea-startup-momentum-at-slush-2026",
+        "https://www.via-health.de/datenschutzerklarung-software"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "VIA HealthTech UG (haftungsbeschränkt), Berlin",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Microsoft Azure and Google Cloud (US companies; processed in the EU/EEA only), AWS Bedrock (US company; processed in Germany only)"
+      },
+      "about": "Turns psychotherapy sessions into structured clinical notes and drafts psychological reports, so therapists spend less time on paperwork. Used by more than 4,000 clinicians; 14-day free trial."
+    },
+    {
+      "name": "Chalkie.ai",
+      "desc": "Generates curriculum-aligned lesson plans, slides and worksheets for teachers",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": "🇬🇧",
+      "link": "https://chalkie.ai/",
+      "cats": ["education"],
+      "provider": "DigitalOcean (primary), AWS (archive)",
+      "providerCountry": "🇺🇸",
+      "location": "eu — DigitalOcean servers in Amsterdam, backups in London, archive in AWS Frankfurt. AI via Google Vertex (Gemini), OpenAI, Runware and OpenRouter.",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://cloud.google.com/blog/topics/startups/google-cloud-highlights-emea-startup-momentum-at-slush-2026",
+        "https://chalkie.ai/",
+        "https://chalkie.ai/en/privacy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Chalkie AI Ltd, London (registered address)",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Google Vertex (Gemini), OpenAI, Runware, OpenRouter"
+      }
+    },
+    {
+      "name": "Tandem Health",
+      "desc": "AI medical assistant for clinicians: writes consultation notes and is expanding into clinic software",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://tandemhealth.ai/",
+      "cats": ["healthcare"],
+      "provider": "Microsoft Azure (option: European cloud providers)",
+      "providerCountry": "🇺🇸",
+      "location": "eu — Built on Microsoft Azure, hosted in Europe, with an option for European cloud providers. All patient data processed in Europe (company statement).",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://thenextweb.com/news/tandem-health-100m-series-b-scaleup-europe-fund",
+        "https://tandemhealth.ai/ai-info"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Tandem Health AB, Stockholm",
+      "evidence": "website",
+      "ai": {
+        "c": "unk",
+        "t": "Not named"
+      },
+      "about": "An AI assistant for clinicians that listens to the consultation and writes the medical notes. It's used by about 10,000 care organisations across 14 European countries and is growing into wider clinic software."
+    },
+    {
+      "name": "Pluggdax",
+      "desc": "Swedish study web app that turns your own photos, documents and text into quizzes, flashcards and vocabulary tests",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://pluggdax.se/",
+      "cats": ["education"],
+      "provider": "Amazon Web Services (EU region)",
+      "providerCountry": "🇺🇸",
+      "location": "eu + some us (AI and voice services in the US)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://pluggdax.se/",
+        "https://pluggdax.se/sv/privacy/",
+        "https://pluggdax.se/sv/termsConditions/",
+        "https://funnelfeedr.com/en/company/se/northwind-labs-ab-5594731332"
+      ],
+      "status": "listed",
+      "labels": ["Made by the Atlas publisher"],
+      "parent": "NorthWind Labs AB (559473-1332), Falköping",
+      "evidence": "policy",
+      "ai": {
+        "c": "mixed",
+        "t": "Anthropic Claude (US company), Mistral AI (French company), Berget (Swedish company), ElevenLabs (US company)"
+      },
+      "company": "NorthWind Labs AB"
+    },
+    {
+      "name": "Legora",
+      "desc": "AI agents and an agentic operating system for legal work",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://legora.com/",
+      "cats": ["legal"],
+      "provider": "Microsoft, AWS, Google Cloud (EU/EEA for EU customers); turbopuffer for search indexes",
+      "providerCountry": "mixed",
+      "location": "eu/eea (separate US and Asia-Pacific setups for customers there)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://legora.com/legal/privacy-policy",
+        "https://legora.com/legal/eu-pre-approved-sub-processors",
+        "https://legora.com/security"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Legora AB (559338-6872), Stockholm, and its subsidiaries",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "OpenAI, plus models via Microsoft, AWS and Google (US companies; processed in the EU/EEA)"
+      },
+      "about": "AI for lawyers: agents that review documents, research and draft, inside a shared workspace for legal teams. Used by more than 2,400 law firms and in-house legal teams in 80 markets.",
+      "hostOptions": ["region"],
+      "regionChoice": "EU/EEA, US or Asia-Pacific (by customer setup)",
+      "providerSplit": {
+        "eu": "DeepL (German company; optional translation); Linkup (French company; web search)",
+        "us": "Microsoft, AWS, Google Cloud (US companies; EU/EEA residency); turbopuffer (Canadian company; EU/EEA residency)"
+      },
+      "sourcesVerified": "2026-12-01"
+    },
+    {
+      "name": "Langdock",
+      "desc": "Model-agnostic enterprise AI platform for chat, assistants and agents",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://www.langdock.com/",
+      "cats": ["assistants"],
+      "provider": "Microsoft Azure (EU)",
+      "providerCountry": "🇺🇸",
+      "location": "eu",
+      "selfHost": "yes (own cloud or on-prem via Kubernetes; Enterprise plans from 5,000+ seats)",
+      "sov": 2,
+      "sources": [
+        "https://langdock.com/imprint",
+        "https://langdock.com/security"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Langdock GmbH, Berlin (HRB 254499)",
+      "evidence": "policy",
+      "ai": {
+        "c": "choice",
+        "t": "Several model providers; most models can be set to run in the EU; bring your own API keys"
+      },
+      "about": "A company-wide AI platform where employees chat with AI, build assistants and run agents, choosing between many different models. Aimed at businesses that want one controlled AI tool for everyone.",
+      "hostOptions": ["selfhost"],
+      "sourcesVerified": "2026-12-01"
+    },
+    {
+      "name": "Black Forest Labs",
+      "desc": "Image and video generation models (FLUX), via API and open weights",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://bfl.ai/",
+      "cats": ["image"],
+      "provider": "Microsoft Azure",
+      "providerCountry": "🇺🇸",
+      "location": "global by default; eu-only endpoint available (api.eu.bfl.ai)",
+      "selfHost": "yes (FLUX self-hosted commercial licence)",
+      "sov": 0,
+      "sources": [
+        "https://bfl.ai/legal/imprint",
+        "https://bfl.ai/legal/privacy-policy",
+        "https://trust.bfl.ai/subprocessors",
+        "https://help.bfl.ai/articles/9532536301-which-api-endpoint-should-i-use",
+        "https://bfl.ai/legal/developer-terms-of-service"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "BFL GmbH, Freiburg (HRB 291820, Munich register court): data controller for the EEA, Switzerland and UK; Black Forest Labs Inc. (US) elsewhere",
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "BFL's own FLUX models"
+      },
+      "hostOptions": ["region", "selfhost"],
+      "regionChoice": "Global endpoint by default; EU-only (api.eu.bfl.ai) or US-only (api.us.bfl.ai) endpoints",
+      "sourcesVerified": "2026-12-01"
+    },
+    {
+      "name": "Corti",
+      "desc": "Clinical AI models for documentation, medical coding and speech-to-text",
+      "country": "🇩🇰",
+      "hq": "🇩🇰",
+      "legal": "🇩🇰",
+      "link": "https://www.corti.ai/",
+      "cats": ["healthcare"],
+      "provider": "Microsoft Azure (EU instance: Netherlands, Ireland, Sweden); GPU compute from Scaleway and DCAI (Denmark)",
+      "providerCountry": "mixed",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://corti.ai/legal/subprocessors/eu",
+        "https://corti.ai/legal/master-terms-of-service-corti-models",
+        "https://corti.ai/legal/privacy-policy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Corti ApS, Copenhagen (company no. 35669825) for EEA and Swiss customers; Corti America Inc. (US) and Corti AI UK Limited (UK) elsewhere",
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "Corti's own models; Speechmatics (UK company; processed in Ireland) for some languages"
+      },
+      "providerSplit": {
+        "eu": "Scaleway (French company; AI processing only, doesn't store customer data); DCAI (Danish company; inference, training and GPU capacity)",
+        "us": "Microsoft Azure (US company; servers in the Netherlands, Ireland and Sweden)"
+      },
+      "sourcesVerified": "2026-12-01"
+    },
+    {
+      "name": "Dust",
+      "desc": "Enterprise workspace where teams build and share AI agents",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://dust.tt/",
+      "cats": ["assistants"],
+      "provider": "Google Cloud Platform; Qdrant Cloud (vector database)",
+      "providerCountry": "🇺🇸",
+      "location": "eu or us (customer choice); some transfers to the US",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://dust.tt/home/security",
+        "https://dust.tt/home/platform-privacy",
+        "https://trust.dust.com/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Permutation Labs, Paris (named in the privacy policy)",
+      "evidence": "policy",
+      "ai": {
+        "c": "choice",
+        "t": "You choose: OpenAI, Anthropic, Google, Fireworks (US companies) or Mistral (French company)"
+      },
+      "hostOptions": ["region"],
+      "regionChoice": "EU or US",
+      "sourcesVerified": "2026-12-01"
+    },
+    {
+      "name": "H Company",
+      "desc": "Computer-use AI agents that operate software like a person",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://hcompany.ai/",
+      "cats": ["automation"],
+      "provider": "Amazon Web Services (EU region)",
+      "providerCountry": "🇺🇸",
+      "location": "eu + some us (GPU inference clusters not available in the EU)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://hcompany.ai/terms-of-use",
+        "https://hcompany.ai/dpa",
+        "https://hcompany.ai/newsroom/h-company-aws-european-sovereign-cloud-press-release"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "H Company (SAS), 8 rue Sainte-Cécile, Paris",
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "H Company's own models"
+      },
+      "sourcesVerified": "2026-12-01"
+    },
+    {
+      "name": "Deepslate",
+      "desc": "End-to-end speech-to-speech voice AI model, via self-serve platform and API",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://deepslate.eu/",
+      "cats": ["voice"],
+      "provider": "Not named (terms: processing primarily in Germany)",
+      "providerCountry": "unknown",
+      "location": "de",
+      "selfHost": "yes (enterprise)",
+      "sov": 0,
+      "sources": [
+        "https://tech.eu/2026/10/01/deepslate-secures-eur77m-for-its-european-voice-ai-platform/",
+        "https://deepslate.eu/",
+        "https://deepslate.eu/terms-of-service",
+        "https://deepslate.eu/privacy-policy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Deepslate GmbH, Templin (German law)",
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "Deepslate's own speech-to-speech model"
+      },
+      "about": "A voice AI model that listens and answers in speech directly, without converting to text in between, which keeps responses fast (about 440 ms). Developers use it to build voice agents in 27 languages through a self-serve API.",
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "Speechmatics",
+      "desc": "Speech-to-text and text-to-speech via cloud API, on-premises or on-device",
+      "country": "🇬🇧",
+      "hq": "🇬🇧",
+      "legal": "🇬🇧",
+      "link": "https://www.speechmatics.com/",
+      "cats": ["voice"],
+      "provider": "Amazon Web Services, Microsoft Azure",
+      "providerCountry": "🇺🇸",
+      "location": "uk/eu + some us (data may be stored on US servers; US support access)",
+      "selfHost": "yes (on-prem, on-device)",
+      "sov": 2,
+      "sources": [
+        "https://www.speechmatics.com/ai-info",
+        "https://www.speechmatics.com/",
+        "https://www.speechmatics.com/legal/privacy-policy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Cantab Research Limited (trading as Speechmatics), Cambridge",
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "Speechmatics' own speech models"
+      },
+      "about": "Speech-to-text and text-to-speech for developers and enterprises, used in areas like media and healthcare. You can call it as a cloud API or run it on your own servers or devices.",
+      "hostOptions": ["selfhost"]
+    },
+    {
+      "name": "Gradium",
+      "desc": "Audio language models that turn LLMs into real-time voices",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://gradium.ai/",
+      "cats": ["voice"],
+      "provider": "Scaleway (France), AWS (EU, US), Google Cloud (US, EU, from 9 Dec 2026)",
+      "providerCountry": "mixed",
+      "location": "eu + us (EU-only processing for organisations enrolled in data residency, via eu.api.gradium.ai)",
+      "selfHost": "partial (on-device TTS)",
+      "sov": 2,
+      "sources": [
+        "https://sifted.eu/articles/gradium-70m-seed-voice-ai",
+        "https://gradium.ai/",
+        "https://trust.gradium.ai/",
+        "https://gradium.ai/data-processing-agreement",
+        "https://gradium.ai/terms-of-service",
+        "https://gradium.ai/blog/eu-data-residency-zero-data-retention"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Gradium SAS, 151bis rue Saint-Honoré, Paris (RCS Paris 989 284 955); French law and Paris courts",
+      "evidence": "policy",
+      "ai": {
+        "c": "eu",
+        "t": "Gradium's own audio models (Kyutai spin-out)"
+      },
+      "about": "Real-time voice models from a team spun out of the Paris research lab Kyutai: text-to-speech, speech-to-text, voice cloning and live translation. Self-serve plans from $9 a month.",
+      "hostOptions": ["region", "selfhost-partly"]
+    },
+    {
+      "name": "ai|coustics",
+      "desc": "API and SDK that clean up and enhance speech audio",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://ai-coustics.com/",
+      "cats": ["voice"],
+      "provider": "Amazon Web Services (Frankfurt), Cloudflare",
+      "providerCountry": "🇺🇸",
+      "location": "de + some us (Modal, Soniox and other subprocessors in the US)",
+      "selfHost": "unknown",
+      "sov": 2,
+      "sources": [
+        "https://partechpartners.com/news/berlin-based-aicoustics-raises-5m-seed-round-bringing-studio-quality-sound-to-voice-ai",
+        "https://ai-coustics.com/",
+        "https://ai-coustics.com/legal/privacy-policy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "ai-coustics GmbH, Berlin",
+      "evidence": "policy",
+      "ai": {
+        "c": "mixed",
+        "t": "Own enhancement models; Soniox (US) and Modal (US) also listed as processors"
+      },
+      "about": "Cleans up speech audio in real time, removing noise and improving clarity from ordinary microphones. Developers add it to voice apps and voice agents through an API or SDK."
+    },
+    {
+      "name": "Reson8",
+      "desc": "Customisable speech recognition for European languages and industry jargon",
+      "country": "🇳🇱",
+      "hq": "🇳🇱",
+      "legal": "🇳🇱",
+      "link": "https://www.reson8.dev/",
+      "cats": ["voice"],
+      "provider": "Own GPUs in the Netherlands",
+      "providerCountry": "🇳🇱",
+      "location": "nl",
+      "selfHost": "yes (open model Rumble-2-Flash on Hugging Face)",
+      "sov": 3,
+      "sources": [
+        "https://thenextweb.com/news/reson8-raises-e5m-to-build-europe-first-speech-ai",
+        "https://www.neowin.net/news/reson8-outs-rumble-2-flash-ai-speech-model-as-free-download-promises-speed-despite-accuracy/",
+        "https://www.reson8.dev/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Resonate Labs B.V., Amsterdam",
+      "evidence": "website",
+      "ai": {
+        "c": "eu",
+        "t": "Reson8's own models, incl. open-weights Rumble-2-Flash"
+      },
+      "about": "Speech recognition (speech-to-text) for European languages that you can tune to your own vocabulary and industry jargon. Use it through an API with a free tier, or download its open model and run it yourself.",
+      "fullyEuropean": {
+        "legalEntityProof": "https://www.reson8.dev/",
+        "hostingProof": "https://trust.reson8.dev/",
+        "scope": "Speech recognition (audio and transcripts)",
+        "checked": "2026-12-01"
+      },
+      "hostOptions": ["open-model"]
+    },
+    {
+      "name": "Synthflow",
+      "desc": "No-code platform for AI voice agents that handle phone calls",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://synthflow.ai/",
+      "cats": ["enterprise"],
+      "provider": "Amazon Web Services; US or EU region chosen at setup",
+      "providerCountry": "🇺🇸",
+      "location": "eu or us (customer choice); some connected providers may process elsewhere",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://tech.eu/2025/06/24/synthflow-ai-raises-20m-to-transform-the-global-conversational-ai-market/",
+        "https://synthflow.ai/",
+        "https://docs.synthflow.ai/imprint",
+        "https://security.synthflow.ai"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "AgentFlow AI GmbH, Berlin (HRB 255004 B)",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "ElevenLabs, Deepgram, OpenAI (subprocessors)"
+      },
+      "about": "Build AI voice agents that answer and make phone calls, working inside your existing phone system and CRM. Aimed at contact centres and larger companies; sold through annual contracts.",
+      "hostOptions": ["region"]
+    },
+    {
+      "name": "Berget Code",
+      "desc": "Agentic coding for regulated European teams, using open models through OpenCode and Pi",
+      "country": "🇸🇪",
+      "hq": "🇸🇪",
+      "legal": "🇸🇪",
+      "link": "https://berget.ai/en/code",
+      "cats": ["coding"],
+      "provider": "Own hardware (Berget-owned GPU nodes)",
+      "providerCountry": "🇸🇪",
+      "location": "se",
+      "selfHost": "no",
+      "sov": 3,
+      "sources": ["https://berget.ai/en/code", "https://berget.ai/en/terms"],
+      "status": "listed",
+      "labels": [],
+      "parent": "Berget AI AB (559504-7522), Stockholm",
+      "company": "Berget AI AB",
+      "evidence": "website",
+      "ai": {
+        "c": "open",
+        "t": "Frontier open models on Berget's own GPUs"
+      },
+      "specs": [
+        ["Type", "Agentic coding platform"],
+        ["Works in", "OpenCode and Pi agent tools"],
+        ["Models", "Frontier open models on Berget's own GPUs"],
+        ["Price", "€150 per developer per month"]
+      ],
+      "about": "A coding agent setup for development teams in regulated organisations. It works through the open-source OpenCode and Pi tools, and every request runs on open models on Berget's own GPUs in Sweden. Fixed price per developer.",
+      "fullyEuropean": {
+        "legalEntityProof": "https://berget.ai/en/terms",
+        "hostingProof": "https://berget.ai/en/code",
+        "scope": "Coding agent inference",
+        "checked": "2026-12-01"
+      }
+    },
+    {
+      "name": "JetBrains Junie",
+      "desc": "AI coding agent inside JetBrains IDEs and as a CLI",
+      "country": "🇨🇿",
+      "hq": "🇨🇿",
+      "legal": "🇨🇿",
+      "link": "https://www.jetbrains.com/junie/",
+      "cats": ["coding"],
+      "provider": "unknown",
+      "providerCountry": "unknown",
+      "location": "unknown",
+      "selfHost": "partial (local models via Ollama, LM Studio)",
+      "sov": 0,
+      "sources": [
+        "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai-service/",
+        "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/service-providers/",
+        "https://blog.jetbrains.com/junie/2026/06/junie-coding-agent-out-of-beta/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "JetBrains s.r.o., Prague (ID 265 02 275)",
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "OpenAI, Google, Anthropic, SpaceXAI (US companies); or local models you run yourself"
+      },
+      "specs": [
+        ["Type", "Coding agent"],
+        ["Works in", "All JetBrains IDEs, Junie CLI"],
+        [
+          "Models",
+          "Your own key for Anthropic, OpenAI, Google and others, or local models (Ollama, LM Studio)"
+        ],
+        ["Price", "Not checked"]
+      ],
+      "hostOptions": ["selfhost-partly"]
+    }
+  ],
+  "checked": "2026-12-01"
+}

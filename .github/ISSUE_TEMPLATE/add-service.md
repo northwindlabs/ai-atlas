@@ -9,11 +9,11 @@ assignees: ''
 ## Service Information
 
 **Service Name**:
-**Category**: <!-- e.g., Chat, Image, Video, Audio, etc. -->
+**Category**: <!-- e.g., Chat, Coding, Meetings & transcription, Voice & speech -->
 **Description**: <!-- Brief description (max 150 characters) -->
-**Icon (emoji suggestion)**:
 **Country**: <!-- Where is the company headquartered? -->
 **Website URL**:
+**Privacy policy / DPA / subprocessor list** (if you found them):
 **Generative AI Component**: <!-- Describe the generative AI technology used by this service -->
 
 ## Why should this service be added?
