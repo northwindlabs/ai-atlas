@@ -14,6 +14,7 @@ import {
 } from '../../lib/atlas';
 import { AtlasContext, AtlasCtx } from './AtlasContext';
 import { ListHead, MiniCard, ServiceCard, ServiceRow } from './ServiceViews';
+import { track } from '../../lib/track';
 
 type View = 'cards' | 'list' | 'company';
 interface Filters {
@@ -432,7 +433,10 @@ export default function Explorer({
           />
           <select
             value={f.cat}
-            onChange={(e) => set({ cat: e.target.value })}
+            onChange={(e) => {
+              set({ cat: e.target.value });
+              if (e.target.value) track(`category/${e.target.value}`);
+            }}
             aria-label="Category"
           >
             <option value="">All categories</option>
@@ -454,7 +458,10 @@ export default function Explorer({
               <input
                 type="checkbox"
                 checked={f.fully}
-                onChange={(e) => set({ fully: e.target.checked })}
+                onChange={(e) => {
+                  set({ fully: e.target.checked });
+                  if (e.target.checked) track('filter/fully-european');
+                }}
               />
               Only fully European
             </label>
@@ -471,7 +478,10 @@ export default function Explorer({
                 key={k}
                 type="button"
                 aria-pressed={view === k}
-                onClick={() => setView(k)}
+                onClick={() => {
+                  if (k !== view) track(`view/${k}`);
+                  setView(k);
+                }}
               >
                 {l}
               </button>
