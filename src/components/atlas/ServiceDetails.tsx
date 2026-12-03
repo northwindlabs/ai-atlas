@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { EV, Item, host, isFullyEU, isUnk, prettyLoc } from '../../lib/atlas';
 import { LinkedText, XLink, useAtlas } from './AtlasContext';
+import { track } from '../../lib/track';
 
 function Val({ v, unk = 'Not found yet' }: { v: string | null; unk?: string }) {
   if (isUnk(v))
@@ -249,7 +250,12 @@ export function ServiceDetails({ i }: { i: Item }) {
           <ul className="srcs">
             {i.sources.map((s) => (
               <li key={s}>
-                <a href={s} target="_blank" rel="noopener noreferrer">
+                <a
+                  href={s}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => track(`source/${i.name}`)}
+                >
                   {sourceLabel(s)}
                 </a>
                 <small>checked {checked}</small>

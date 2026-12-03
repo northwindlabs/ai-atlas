@@ -12,6 +12,7 @@ import {
   OwnerPills,
 } from './Pills';
 import { ServiceDetails } from './ServiceDetails';
+import { track } from '../../lib/track';
 
 type Why = SearchHit['reason'];
 
@@ -22,6 +23,7 @@ export function ServiceCard({ i, why }: { i: Item; why?: Why }) {
       className={`card st-${i.status}${why ? ' uses' : ''}`}
       data-name={i.name}
       id={`s-${slug(i.name)}`}
+      onToggle={(e) => e.currentTarget.open && track(`open/${i.name}`)}
     >
       <summary>
         <div className="row1">
@@ -58,6 +60,7 @@ export function ServiceRow({ i, why }: { i: Item; why?: Why }) {
       className={`lrow st-${i.status}${why ? ' uses' : ''}`}
       data-name={i.name}
       id={`s-${slug(i.name)}`}
+      onToggle={(e) => e.currentTarget.open && track(`open/${i.name}`)}
     >
       <summary>
         <span className="ln">
