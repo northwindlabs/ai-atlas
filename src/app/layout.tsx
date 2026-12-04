@@ -25,7 +25,7 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'European AI Atlas: European AI tools and where your data lives',
+    default: 'European AI Atlas: 100+ European AI companies, models and tools',
     template: '%s · European AI Atlas',
   },
   description: SITE_DESCRIPTION,

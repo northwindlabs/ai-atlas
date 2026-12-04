@@ -144,6 +144,7 @@ const LOC: Record<string, string> = {
   il: 'Israel',
   is: 'Iceland',
   es: 'Spain',
+  nl: 'Netherlands',
   'us-default': 'US by default',
 };
 
