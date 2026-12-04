@@ -2972,6 +2972,32 @@
         "c": "open",
         "t": "Open models run in EU data centres; its chat product can also use OpenAI, Anthropic and others if you switch them on"
       }
+    },
+    {
+      "name": "MimikFlow",
+      "desc": "AI SDR for B2B sales: finds leads with buying signals, writes LinkedIn, email and WhatsApp follow-ups, and an AI setter books meetings",
+      "country": "🇫🇷",
+      "hq": "🇫🇷",
+      "legal": "🇫🇷",
+      "link": "https://mimikflow.com/",
+      "cats": ["marketing", "automation"],
+      "provider": "Supabase (database, Frankfurt); AI and several other subprocessors in the US",
+      "providerCountry": "🇺🇸",
+      "location": "eu (database) + us (AI models, payments, web search)",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://mimikflow.com/privacy",
+        "https://mimikflow.com/terms"
+      ],
+      "status": "proposed",
+      "labels": [],
+      "parent": null,
+      "evidence": "policy",
+      "ai": {
+        "c": "us",
+        "t": "Anthropic Claude, OpenAI GPT and Google Gemini (US companies, partly via OpenRouter)"
+      }
     }
   ],
   "checked": "2026-12-03"
