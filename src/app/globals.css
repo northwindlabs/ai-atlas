@@ -1277,7 +1277,7 @@ section.method a {
   flex: 1 1 220px;
   min-width: 0;
   font: inherit;
-  font-size: 15px;
+  font-size: 16px; /* under 16px makes iPhones zoom in on tap */
   padding: 10px 14px;
   border: 1px solid var(--line-strong);
   border-radius: 11px;

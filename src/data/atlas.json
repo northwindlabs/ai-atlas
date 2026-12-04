@@ -179,10 +179,10 @@
     },
     {
       "name": "aineo",
-      "desc": "Swiss AI interface built for organisations. Your data does not leave Switzerland and is not processed by non-Swiss entities.",
+      "desc": "Swiss AI interface built for organisations. By default, data is processed in Switzerland and not shared with foreign companies.",
       "country": "🇨🇭",
       "hq": "🇨🇭",
-      "legal": null,
+      "legal": "🇨🇭",
       "link": "https://www.aineo.swiss",
       "cats": ["chat"],
       "provider": "unknown",
@@ -190,15 +190,19 @@
       "location": "ch",
       "selfHost": "no",
       "sov": 0,
-      "sources": ["https://www.aineo.swiss"],
+      "sources": [
+        "https://www.aineo.swiss",
+        "https://www.aineo.swiss/impressum.html"
+      ],
       "status": "listed",
       "labels": [],
-      "parent": null,
+      "parent": "aineo AG, Rapperswil-Jona (CHE-486.272.830)",
       "evidence": "website",
       "ai": {
         "c": "choice",
-        "t": "Open models hosted in Switzerland (Qwen, Apertus, Mistral…); optional OpenAI, Anthropic, Gemini"
-      }
+        "t": "Open models hosted in Switzerland (Qwen, Apertus, GPT-OSS, Mistral, DeepSeek); optional OpenAI, Anthropic, Gemini"
+      },
+      "company": "aineo AG"
     },
     {
       "name": "ConnectAI",
@@ -1523,24 +1527,30 @@
       "desc": "AI-powered translation with human-like accuracy and fluency",
       "country": "🇩🇪",
       "hq": "🇩🇪",
-      "legal": null,
+      "legal": "🇩🇪",
       "link": "https://www.deepl.com",
       "cats": ["translation"],
-      "provider": "Own servers in European data centres + AWS",
+      "provider": "DeepL’s own data centres and AWS; moving to AWS during 2026",
       "providerCountry": "mixed",
       "location": "eu + us/apac possible by default",
       "selfHost": "no",
       "sov": 2,
-      "sources": ["https://support.deepl.com/hc/en-us/articles/26380849099932"],
+      "sources": [
+        "https://support.deepl.com/hc/en-us/articles/26380849099932",
+        "https://www.deepl.com/en/publisher"
+      ],
       "status": "listed",
       "labels": [],
-      "parent": null,
+      "parent": "DeepL SE, Cologne (HRB 104617)",
       "evidence": "policy",
       "ai": {
         "c": "eu",
         "t": "DeepL's own models"
       },
-      "about": "Translation of text and whole documents, plus writing help, built on DeepL's own AI models. Widely used by businesses that need accurate translations between European languages."
+      "about": "Translation of text and whole documents, plus writing help, built on DeepL's own AI models. Widely used by businesses that need accurate translations between European languages.",
+      "company": "DeepL SE",
+      "hostOptions": ["region"],
+      "regionChoice": "Europe, US or Asia-Pacific by default; a fixed region on some plans"
     },
     {
       "name": "Fair Text",
@@ -1795,22 +1805,24 @@
       "sov": 3,
       "sources": [
         "https://airon.ai",
-        "https://www.mynewsdesk.com/se/airon/pressreleases/airon-secures-investment-from-meanings-capital-partners-to-accelerate-the-development-of-sovereign-european-ai-3455474"
+        "https://www.mynewsdesk.com/se/airon/pressreleases/airon-secures-investment-from-meanings-capital-partners-to-accelerate-the-development-of-sovereign-european-ai-3455474",
+        "https://airon.ai/legal/terms-and-conditions"
       ],
       "status": "listed",
       "labels": [],
-      "parent": "Swedish company, 'European owned and financed' (entity name not stated); investor Meanings Capital Partners",
+      "parent": "AI Iron AB, trading as Airon, Sweden; investor Meanings Capital Partners",
       "evidence": "website",
       "ai": {
         "c": "eu",
         "t": "Infrastructure: you bring the models"
       },
       "fullyEuropean": {
-        "legalEntityProof": "https://www.mynewsdesk.com/se/airon/pressreleases/airon-secures-investment-from-meanings-capital-partners-to-accelerate-the-development-of-sovereign-european-ai-3455474",
+        "legalEntityProof": "https://airon.ai/legal/terms-and-conditions",
         "hostingProof": "https://airon.ai",
-        "scope": "AI infrastructure (exact legal entity name not published)",
-        "checked": "2026-12-01"
-      }
+        "scope": "AI infrastructure",
+        "checked": "2026-12-03"
+      },
+      "company": "AI Iron AB"
     },
     {
       "name": "Aleph Alpha",
@@ -1987,8 +1999,8 @@
       "fullyEuropean": {
         "legalEntityProof": "https://ai-verse.com/legal/notice/",
         "hostingProof": "https://ai-verse.com/trust/security-compliance/",
-        "scope": "Sovereign SaaS (on-premise is customer-run)",
-        "checked": "2026-12-01"
+        "scope": "Sovereign SaaS (on-premise is customer-run); the website itself runs on Google Cloud in Belgium",
+        "checked": "2026-12-03"
       },
       "hostOptions": ["selfhost"]
     },
@@ -2697,25 +2709,28 @@
       "legal": "🇩🇪",
       "link": "https://ai-coustics.com/",
       "cats": ["voice"],
-      "provider": "Amazon Web Services (Frankfurt), Cloudflare",
+      "provider": "Amazon Web Services (Frankfurt) for accounts; Clerk, Stripe and Metronome (US) for logins and billing. Your audio is processed by the SDK on your own infrastructure",
       "providerCountry": "🇺🇸",
-      "location": "de + some us (Modal, Soniox and other subprocessors in the US)",
-      "selfHost": "unknown",
+      "location": "de + some us (logins, billing and two website demos); your audio stays on your own infrastructure",
+      "selfHost": "yes (the SDK runs on your own servers or devices)",
       "sov": 2,
       "sources": [
-        "https://partechpartners.com/news/berlin-based-aicoustics-raises-5m-seed-round-bringing-studio-quality-sound-to-voice-ai",
-        "https://ai-coustics.com/",
-        "https://ai-coustics.com/legal/privacy-policy"
+        "https://ai-coustics.com/legal/privacy-policy",
+        "https://ai-coustics.com/legal/sub-processors",
+        "https://ai-coustics.com/legal/legal-notice",
+        "https://ai-coustics.com/"
       ],
       "status": "listed",
       "labels": [],
-      "parent": "ai-coustics GmbH, Berlin",
+      "parent": "ai-coustics GmbH, Berlin (HRB 237856 B)",
       "evidence": "policy",
       "ai": {
-        "c": "mixed",
-        "t": "Own enhancement models; Soniox (US) and Modal (US) also listed as processors"
+        "c": "eu",
+        "t": "Own enhancement models, running inside your app. Soniox and Modal (US) only in two demos on its website"
       },
-      "about": "Cleans up speech audio in real time, removing noise and improving clarity from ordinary microphones. Developers add it to voice apps and voice agents through an API or SDK."
+      "about": "Cleans up speech audio in real time, removing noise and improving clarity from ordinary microphones. Developers add it to voice apps and voice agents through an API or SDK.",
+      "hostOptions": ["selfhost"],
+      "company": "ai-coustics GmbH"
     },
     {
       "name": "Reson8",
@@ -2855,7 +2870,109 @@
         ["Price", "Not checked"]
       ],
       "hostOptions": ["selfhost-partly"]
+    },
+    {
+      "name": "Løynd",
+      "desc": "AI API for open models, run on its own GPUs in Norway",
+      "country": "🇳🇴",
+      "hq": "🇳🇴",
+      "legal": "🇳🇴",
+      "link": "https://loynd.no",
+      "cats": ["inference"],
+      "provider": "Own GPU servers in Norway; OVHcloud (France) for extra capacity",
+      "providerCountry": "🇳🇴",
+      "location": "Norway + fr (extra capacity)",
+      "selfHost": "unknown",
+      "sov": 3,
+      "sources": [
+        "https://loynd.no/trust",
+        "https://loynd.no/privacy/",
+        "https://loynd.no/"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Lindeman Technologies AS, Trondheim (org. no. 938 193 045)",
+      "company": "Lindeman Technologies AS",
+      "evidence": "policy",
+      "ai": {
+        "c": "open",
+        "t": "Open models (gpt-oss, Qwen, Mistral Small, Llama) on its own GPUs; OVHcloud in France for extra capacity"
+      },
+      "about": "An API for running open AI models on GPUs the company owns in Norway. Prompts are not stored by default and never used for training. Cloudflare (US) only serves the website, DNS and account emails; API traffic goes straight to its server in Norway.",
+      "hostOptions": ["region"],
+      "regionChoice": "Norway-only keys on request (otherwise Norway or France)"
+    },
+    {
+      "name": "EUrouter",
+      "desc": "One API for AI models from 21 providers, hosted in the EU",
+      "country": "🇳🇱",
+      "hq": "🇳🇱",
+      "legal": "🇳🇱",
+      "link": "https://eurouter.ai",
+      "cats": ["inference"],
+      "provider": "Scaleway (Amsterdam) for the gateway; AI providers listed in its DPA",
+      "providerCountry": "mixed",
+      "providerSplit": {
+        "eu": "Scaleway (hosting); Mistral, Berget, IONOS, OVHcloud, Scaleway and other European AI providers",
+        "us": "AWS Bedrock and Microsoft Foundry (AI, EU regions); Better Stack and PostHog (logs, analytics)"
+      },
+      "location": "nl (gateway); AI providers in the eu/eea, Microsoft Foundry also ch",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://eurouter.ai/dpa",
+        "https://eurouter.ai/providers",
+        "https://eurouter.ai/docs/concepts/routing",
+        "https://eurouter.ai/terms",
+        "https://eurouter.ai/privacy"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "EUrouter B.V., Amsterdam (KVK 42054357)",
+      "company": "EUrouter B.V.",
+      "evidence": "policy",
+      "ai": {
+        "c": "choice",
+        "t": "Models from 21 providers, mostly European; GPT and Claude models are also offered. An \"EU-owned providers only\" setting limits routing to European-headquartered providers"
+      },
+      "about": "A single API that routes requests to AI models from many providers, so developers can switch models without new contracts. It shows that EU hosting and European AI are different things: the gateway runs in Amsterdam, but some models come from US companies.",
+      "europeanOption": {
+        "why": "Turn on \"EU-owned providers only\" in your routing rules (or eu_owned in the API) to use only European-headquartered providers. AWS Bedrock and Microsoft Foundry are US-owned.",
+        "proofUrls": [
+          "https://eurouter.ai/docs/concepts/routing",
+          "https://eurouter.ai/docs/concepts/routing-rules"
+        ],
+        "checked": "2026-12-03"
+      }
+    },
+    {
+      "name": "LLMBase",
+      "desc": "AI inference API for open models in EU data centres",
+      "country": "🇩🇪",
+      "hq": "🇩🇪",
+      "legal": "🇩🇪",
+      "link": "https://llmbase.ai",
+      "cats": ["inference"],
+      "provider": "Hetzner (Germany, Finland) and Nebius (Finland, France) for inference; Cloudflare (US) for the app and its database",
+      "providerCountry": "mixed",
+      "location": "eu",
+      "selfHost": "no",
+      "sov": 2,
+      "sources": [
+        "https://llmbase.ai/legal/imprint",
+        "https://llmbase.ai/legal/privacy",
+        "https://llmbase.ai"
+      ],
+      "status": "listed",
+      "labels": [],
+      "parent": "Eyloo GmbH, Montabaur (HRB 28282)",
+      "company": "Eyloo GmbH",
+      "evidence": "policy",
+      "ai": {
+        "c": "open",
+        "t": "Open models run in EU data centres; its chat product can also use OpenAI, Anthropic and others if you switch them on"
+      }
     }
   ],
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
 }
