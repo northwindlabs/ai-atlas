@@ -29,12 +29,24 @@ function StructuredData() {
     '@context': 'https://schema.org',
     '@graph': [
       {
+        '@type': 'Organization',
+        '@id': `${SITE_URL}/#organization`,
+        name: SITE_NAME,
+        url: `${SITE_URL}/`,
+        logo: `${SITE_URL}/atlas-mark.svg`,
+        description: SITE_DESCRIPTION,
+        email: 'contact@aiatlas.eu',
+        founder: { '@type': 'Person', name: 'Elin Fritiofsson' },
+        sameAs: [REPO],
+      },
+      {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: `${SITE_URL}/`,
         name: SITE_NAME,
         description: SITE_DESCRIPTION,
         inLanguage: 'en',
+        publisher: { '@id': `${SITE_URL}/#organization` },
       },
       {
         '@type': 'Dataset',
@@ -53,7 +65,7 @@ function StructuredData() {
           'EU hosting',
           'AI alternatives',
         ],
-        creator: { '@type': 'Organization', name: SITE_NAME, url: REPO },
+        creator: { '@id': `${SITE_URL}/#organization` },
         distribution: [
           {
             '@type': 'DataDownload',

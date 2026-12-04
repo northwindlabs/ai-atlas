@@ -273,6 +273,7 @@ export function ServiceDetails({ i }: { i: Item }) {
           href={i.link}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => track(`visit/${i.name}`)}
         >
           Visit {host(i.link)}
         </a>

@@ -2,6 +2,11 @@
 
 import { useState } from 'react';
 
+// Same check as the newsletter API: one @, no spaces, a dot in the domain,
+// at most 254 characters. The API checks again, since anyone can call it.
+const EMAIL = /^[^\s@]{1,64}@[^\s@]+\.[^\s@]{2,}$/;
+const isEmail = (v: string) => v.length <= 254 && EMAIL.test(v);
+
 export default function NewsletterSubscription() {
   const [status, setStatus] = useState<
     'idle' | 'loading' | 'success' | 'error'
@@ -26,8 +31,14 @@ export default function NewsletterSubscription() {
         onSubmit={async (e) => {
           e.preventDefault();
           const form = e.target as HTMLFormElement;
-          const email = (form.elements.namedItem('email') as HTMLInputElement)
-            .value;
+          const email = (
+            form.elements.namedItem('email') as HTMLInputElement
+          ).value.trim();
+          if (!isEmail(email)) {
+            setStatus('error');
+            setErrorMessage('Please enter a valid email address.');
+            return;
+          }
 
           setStatus('loading');
           try {
@@ -51,12 +62,17 @@ export default function NewsletterSubscription() {
               setStatus('success');
               form.reset();
             } else {
-              throw new Error('Failed to subscribe');
+              // The API explains what went wrong, e.g. an invalid address.
+              const data = await response.json().catch(() => null);
+              throw new Error(
+                data?.error ||
+                  'Sorry, there was an error. Please try again later.'
+              );
             }
           } catch (error) {
             setStatus('error');
             setErrorMessage(
-              error instanceof Error
+              error instanceof Error && error.message
                 ? error.message
                 : 'Sorry, there was an error. Please try again later.'
             );
@@ -72,6 +88,8 @@ export default function NewsletterSubscription() {
               name="email"
               placeholder="you@example.com"
               aria-label="Email address"
+              autoComplete="email"
+              maxLength={254}
               required
               disabled={busy}
             />
