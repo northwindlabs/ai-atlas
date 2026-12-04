@@ -184,6 +184,25 @@ export default function Explorer({
     [pool, matches, hits]
   );
   const why = (i: Item) => hits.get(i.name)?.reason;
+
+  // Count what people search for, once they stop typing. Only typed searches
+  // count (not links that fill the box). Anything that could be personal, like
+  // an email address or a long number, is never sent.
+  const searchTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const lastSearch = useRef('');
+  const trackSearch = (value: string) => {
+    clearTimeout(searchTimer.current);
+    searchTimer.current = setTimeout(() => {
+      const term = value.trim().toLowerCase().replace(/\s+/g, ' ').slice(0, 40);
+      if (term.length < 2 || term === lastSearch.current) return;
+      if (/@|\d{4,}/.test(term)) return;
+      lastSearch.current = term;
+      const found = pool.some((i) => searchHit(i, term, categories) !== null);
+      track(`${found ? 'search' : 'search-none'}/${term}`);
+    }, 1500);
+  };
+  useEffect(() => () => clearTimeout(searchTimer.current), []);
+
   // Services that only match because they use the searched provider are shown
   // after the direct matches, below a divider. Only when the search has
   // narrowed to one service (e.g. "scaleway"), or found no service by name
@@ -427,7 +446,10 @@ export default function Explorer({
           <input
             type="search"
             value={f.q}
-            onChange={(e) => set({ q: e.target.value })}
+            onChange={(e) => {
+              set({ q: e.target.value });
+              trackSearch(e.target.value);
+            }}
             placeholder="Search services, countries, providers…"
             aria-label="Search"
           />

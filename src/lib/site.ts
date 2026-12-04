@@ -10,7 +10,7 @@ export const SITE_URL = (
 
 export const SITE_NAME = 'European AI Atlas';
 export const SITE_DESCRIPTION =
-  'European AI services, where each company is based and where your data actually lives. Mostly from each company’s own documents, with sources.';
+  '100+ European AI companies, models and tools: where each company is based, where your data is stored and which AI it uses. With sources.';
 export const REPO = 'https://github.com/northwindlabs/ai-atlas';
 
 export const listed = atlas.items.filter((i) => i.status === 'listed');
