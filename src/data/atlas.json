@@ -2972,6 +2972,30 @@
         "c": "open",
         "t": "Open models run in EU data centres; its chat product can also use OpenAI, Anthropic and others if you switch them on"
       }
+    },
+    {
+      "name": "Nextbit",
+      "desc": "Spanish inference API for open-weight models (Gemma, DeepSeek, Qwen), OpenAI- and Anthropic-compatible, with an EU-only endpoint.",
+      "country": "🇪🇸",
+      "hq": "🇪🇸",
+      "legal": "🇪🇸",
+      "link": "https://www.nextbit256.com/",
+      "cats": ["inference"],
+      "provider": null,
+      "providerCountry": null,
+      "location": null,
+      "selfHost": null,
+      "sov": 0,
+      "ai": { "c": "unk", "t": "Not named" },
+      "evidence": "policy",
+      "sources": [
+        "https://www.nextbit256.com/en/docs/legal-notice",
+        "https://www.nextbit256.com/en/docs/privacy-policy",
+        "https://www.nextbit256.com/en/docs/dpa"
+      ],
+      "labels": [],
+      "parent": null,
+      "status": "proposed"
     }
   ],
   "checked": "2026-12-03"
