@@ -32,31 +32,32 @@
   "items": [
     {
       "name": "Mistral Vibe",
-      "desc": "European large language model with state-of-the-art performance, available in multiple languages",
+      "desc": "Mistral's AI assistant for chat, research and coding",
       "country": "🇫🇷",
       "hq": "🇫🇷",
-      "legal": null,
+      "legal": "🇫🇷",
       "link": "https://mistral.ai/",
       "cats": ["chat", "coding"],
-      "provider": "Microsoft Azure (Sweden, Norway), Google Cloud (NL, BE; US for the US API), Mistral Compute (France), CoreWeave (EEA), Scaleway and OVH for Vibe Code Web",
+      "provider": "Microsoft Azure (Sweden, Norway), Google Cloud (NL, BE; US for the US API), Mistral Compute (France), CoreWeave (EEA); for Vibe Code Web also Scaleway (France), OVHcloud (Germany, US), Backblaze (Netherlands), Latitude.sh and Vultr (worldwide)",
       "providerCountry": "mixed",
-      "location": "eu + some us (only for some features: the optional US API, image generation by Black Forest Labs Inc. and web search by Brave)",
+      "location": "eu + some us (the optional US API; image generation by Black Forest Labs; web search by Brave; payments by Stripe; Vibe Code Web partly on OVHcloud in the US and on worldwide hosts)",
       "selfHost": "no",
       "sov": 2,
       "sources": [
-        "https://help.mistral.ai/en/articles/156206-when-using-mistral-ai-s-api-where-is-my-data-stored",
         "https://opentermsarchive.org/en/memos/mistral-operates-usa-no-notification/",
+        "https://legal.mistral.ai/terms/privacy-policy",
         "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe",
-        "https://venturebeat.com/technology/a-european-ai-challenger-goes-after-github-copilot-mistral-launches-vibe-2-0",
-        "https://trust.mistral.ai/subprocessors"
+        "https://trust.mistral.ai/subprocessors",
+        "https://docs.mistral.ai/resources/release-note/2026-05-28-vibe-unified-agent-launch",
+        "https://heise.de/-11311685"
       ],
       "status": "listed",
       "labels": [],
-      "parent": null,
+      "parent": "Mistral AI, Paris (952 418 325)",
       "evidence": "policy",
       "ai": {
         "c": "eu",
-        "t": "Mistral's own models"
+        "t": "Mistral's own models; image generation by Black Forest Labs (US company; processed in the US) or Pruna AI (German company; EEA)"
       },
       "company": "Mistral AI",
       "specs": [
@@ -66,13 +67,174 @@
         ],
         ["Works in", "Terminal (CLI), VS Code extension, web"],
         ["Models", "Mistral's own; Devstral 2 for coding"],
-        ["Price", "Included in paid plans; Pro was $14.99/month in Jan 2026"]
+        ["Price", "Pro €17.99/month, Team €29.99 per user/month (May 2026)"]
       ],
-      "about": "Mistral's AI assistant, renamed Mistral Vibe in August 2026. You use it for chat, research and work tasks, and its Vibe Code part writes and edits code from the terminal, VS Code or the web.",
+      "about": "Mistral's AI assistant, renamed Mistral Vibe in May 2026. You use it for chat, research and work tasks, and its Vibe Code part writes and edits code from the terminal, VS Code or the web.",
       "providerSplit": {
-        "eu": "Mistral Compute (Mistral's own; France); Scaleway and OVHcloud (French companies; for Vibe Code Web)",
-        "us": "Microsoft Azure (servers in Sweden and Norway); Google Cloud (servers in the Netherlands and Belgium); CoreWeave (servers in the EEA)"
-      }
+        "eu": "Mistral Compute (Mistral’s own; France); Scaleway (French company; France) and OVHcloud (French company; Germany and US) for Vibe Code Web",
+        "us": "Microsoft Azure (servers in Sweden and Norway); Google Cloud (servers in the Netherlands and Belgium; US for the US API); CoreWeave (servers in the EEA); for Vibe Code Web also Backblaze (Netherlands), Latitude.sh and Vultr (worldwide)"
+      },
+      "quotes": [
+        {
+          "url": "https://legal.mistral.ai/terms/privacy-policy",
+          "for": "company",
+          "text": "Mistral AI is a French company incorporated in Paris, under number 952 418 325, having its registered offices at 15 rue des Halles, 75001 Paris",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Microsoft Inc. · Cloud Infrastructure · Sweden, Norway · Products: Vibe, Studio / API",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Google LLC · Cloud Infrastructure · Netherlands, Belgium, United States (US API endpoint) · Products: Vibe, Studio/API (US API)",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Mistral Compute · Cloud infrastructure · France · Products: All",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "CoreWeave Inc. · Inference Provider · EEA · Products: All SaaS",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Scaleway SAS · Product: Vibe Code Web · Cloud Infrastructure · France",
+          "where": "on page 2 of the table: click “Next” below it",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "hidden content"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "OVH Cloud SAS · Product: Vibe Code Web · Cloud Infrastructure · Germany, US",
+          "where": "on page 2 of the table: click “Next” below it",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "hidden content"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Backblaze Inc. · Product: Vibe Code Web · Cloud infrastructure · Netherlands",
+          "where": "on page 2 of the table: click “Next” below it",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "hidden content"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Megaport Inc. · Product: Vibe Code Web · Cloud infrastructure (Latitude.sh) · Worldwide",
+          "where": "on page 2 of the table: click “Next” below it",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "hidden content"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "The Constant Company, LLC · Product: Vibe Code Web · Cloud Infrastructure (Vultr) · Worldwide",
+          "where": "on page 2 of the table: click “Next” below it",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "hidden content"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Brave Software, Inc. · Web Search · United States · Products: Vibe, Studio / API",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Stripe Inc. · Payment and Billing · United States · Products: All Products under a paid subscription",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://opentermsarchive.org/en/memos/mistral-operates-usa-no-notification/",
+          "for": "hosting",
+          "text": "Mistral added the USA to the locations it handles personal data on its Google Cloud Platform infrastructure, whereas it was previously limited to Ireland in the EU.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "ai",
+          "text": "Blackforest Labs Inc. · Image Generation and Editing · United States · Products: Vibe, Studio /API",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "ai",
+          "text": "Pruna AI GmbH · Image Generation and Editing · EEA · Products: Vibe, Studio /API",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later",
+          "where": "on page 1 of the table"
+        },
+        {
+          "url": "https://heise.de/-11311685",
+          "for": "other",
+          "text": "The chatbot Le Chat is now called Vibe and combines agentic capabilities with software development functions.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe",
+          "for": "other",
+          "text": "Le Chat has become Vibe, Mistral's unified agent for productivity and coding.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe",
+          "for": "other",
+          "text": "Available as a command-line tool, a VS Code extension, and a web interface.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://heise.de/-11311685",
+          "for": "other",
+          "text": "Pro costs 17.99 Euros per month, Team 29.99 Euros per user per month.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "LuzIA",
@@ -202,7 +364,59 @@
         "c": "choice",
         "t": "Open models hosted in Switzerland (Qwen, Apertus, GPT-OSS, Mistral, DeepSeek); optional OpenAI, Anthropic, Gemini"
       },
-      "company": "aineo AG"
+      "company": "aineo AG",
+      "quotes": [
+        {
+          "url": "https://www.aineo.swiss/impressum.html",
+          "for": "company",
+          "text": "Handelsregister CHE-486.272.830, St. Gallen",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.aineo.swiss",
+          "for": "hosting",
+          "text": "In der Standardkonfiguration werden sie datenschutzkonform in der Schweiz verarbeitet und nie mit ausländischen Firmen geteilt.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.aineo.swiss",
+          "for": "ai",
+          "text": "In der Schweiz gehostet · Qwen · Apertus · GPT-OSS · Mistral · DeepSeek",
+          "checked": "2026-12-04",
+          "found": true,
+          "where": "under “Eine Plattform. Alle Modelle. Ihre Daten.”, click the expand icon (↗) in the corner of the “KI im vertrauten Chat” tile",
+          "hidden": "a pop-up"
+        },
+        {
+          "url": "https://www.aineo.swiss",
+          "for": "ai",
+          "text": "International · OpenAI · Anthropic · Gemini",
+          "checked": "2026-12-04",
+          "found": true,
+          "where": "under “Eine Plattform. Alle Modelle. Ihre Daten.”, click the expand icon (↗) in the corner of the “KI im vertrauten Chat” tile",
+          "hidden": "a pop-up"
+        },
+        {
+          "url": "https://www.aineo.swiss",
+          "for": "ai",
+          "text": "In der Grundkonfiguration ist unsere Lösung vollständig datenschutzkonform und nutzt in der Schweiz und durch Schweizer Firmen gehostete Modelle für maximale Datenkontrolle.",
+          "checked": "2026-12-04",
+          "found": true,
+          "where": "under “Eine Plattform. Alle Modelle. Ihre Daten.”, click the expand icon (↗) in the corner of the “KI im vertrauten Chat” tile",
+          "hidden": "a pop-up"
+        },
+        {
+          "url": "https://www.aineo.swiss",
+          "for": "ai",
+          "text": "Je nach Anwendungsfall können Sie optional auch führende internationale Modelle einsetzen, jederzeit umschaltbar und ohne Plattformwechsel.",
+          "checked": "2026-12-04",
+          "found": true,
+          "where": "under “Eine Plattform. Alle Modelle. Ihre Daten.”, click the expand icon (↗) in the corner of the “KI im vertrauten Chat” tile",
+          "hidden": "a pop-up"
+        }
+      ]
     },
     {
       "name": "ConnectAI",
@@ -371,7 +585,23 @@
         ],
         "checked": "2026-12-01"
       },
-      "hostOptions": ["selfhost"]
+      "hostOptions": ["selfhost"],
+      "quotes": [
+        {
+          "url": "https://dealroom.co/news/162387-lighton-launches-enterprise-ai-platform-on-scaleways-sovereign-cloud/",
+          "for": "hosting",
+          "text": "LightOn has unveiled LightOn Suite, a new platform for building AI applications on enterprise data, available today as SaaS and as a managed private cloud on Scaleway's French infrastructure.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://dealroom.co/news/162387-lighton-launches-enterprise-ai-platform-on-scaleways-sovereign-cloud/",
+          "for": "ai",
+          "text": "For generation, customers can choose between open models hosted in Europe by Scaleway or providers such as Mistral, Anthropic and OpenAI — with the entire stack built for regulated sectors including finance, asset management and the public sector.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "tl;dv",
@@ -1233,23 +1463,24 @@
       "desc": "Open-weight Large Language Models with self-hosting options and cloud provider partnerships",
       "country": "🇫🇷",
       "hq": "🇫🇷",
-      "legal": null,
+      "legal": "🇫🇷",
       "link": "https://mistral.ai",
       "cats": ["inference", "models"],
-      "provider": "Microsoft Azure (Sweden, Norway), Google Cloud (NL, BE; US for the US API), Mistral Compute (France), CoreWeave (EEA), Scaleway and OVH for Vibe Code Web",
+      "provider": "Microsoft Azure (Sweden, Norway), Google Cloud (NL, BE; US for the US API), Mistral Compute (France), CoreWeave (EEA)",
       "providerCountry": "mixed",
-      "location": "eu + some us (only for some features: the optional US API, image generation by Black Forest Labs Inc. and web search by Brave)",
+      "location": "eu by default; us if you use the US API endpoint (image generation by Black Forest Labs and web search by Brave are processed in the US)",
       "selfHost": "yes (open-weight models)",
       "sov": 2,
       "sources": [
-        "https://help.mistral.ai/en/articles/156206-when-using-mistral-ai-s-api-where-is-my-data-stored",
+        "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+        "https://docs.mistral.ai/studio-api/regional-inference",
+        "https://legal.mistral.ai/terms/privacy-policy",
         "https://opentermsarchive.org/en/memos/mistral-operates-usa-no-notification/",
-        "https://complexdiscovery.com/mistrals-cfo-tells-slush-companies-need-to-own-and-control-their-ai-as-anthropic-heads-to-nasdaq/",
         "https://trust.mistral.ai/subprocessors"
       ],
       "status": "listed",
       "labels": [],
-      "parent": null,
+      "parent": "Mistral AI, Paris (952 418 325)",
       "evidence": "policy",
       "ai": {
         "c": "eu",
@@ -1257,10 +1488,88 @@
       },
       "company": "Mistral AI",
       "providerSplit": {
-        "eu": "Mistral Compute (Mistral's own; France); Scaleway and OVHcloud (French companies; for Vibe Code Web)",
-        "us": "Microsoft Azure (servers in Sweden and Norway); Google Cloud (servers in the Netherlands and Belgium); CoreWeave (servers in the EEA)"
+        "eu": "Mistral Compute (Mistral’s own; France)",
+        "us": "Microsoft Azure (servers in Sweden and Norway); Google Cloud (servers in the Netherlands and Belgium; US for the US API); CoreWeave (servers in the EEA)"
       },
-      "hostOptions": ["open-model"]
+      "hostOptions": ["open-model", "region"],
+      "regionChoice": "EU by default, or the US API endpoint",
+      "quotes": [
+        {
+          "url": "https://legal.mistral.ai/terms/privacy-policy",
+          "for": "company",
+          "text": "Mistral AI is a French company incorporated in Paris, under number 952 418 325, having its registered offices at 15 rue des Halles, 75001 Paris",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+          "for": "hosting",
+          "text": "By default, your data is hosted in the European Economic Area (EEA)",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Microsoft Inc. · Cloud Infrastructure · Sweden, Norway · Products: Vibe, Studio / API",
+          "where": "on page 1 of the table",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Google LLC · Cloud Infrastructure · Netherlands, Belgium, United States (US API endpoint) · Products: Vibe, Studio/API (US API)",
+          "where": "on page 1 of the table",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Mistral Compute · Cloud infrastructure · France · Products: All",
+          "where": "on page 1 of the table",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "CoreWeave Inc. · Inference Provider · EEA · Products: All SaaS",
+          "where": "on page 1 of the table",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Blackforest Labs Inc. · Image Generation and Editing · United States · Products: Vibe, Studio /API",
+          "where": "on page 1 of the table",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later"
+        },
+        {
+          "url": "https://trust.mistral.ai/subprocessors",
+          "for": "hosting",
+          "text": "Brave Software, Inc. · Web Search · United States · Products: Vibe, Studio / API",
+          "where": "on page 1 of the table",
+          "checked": "2026-12-04",
+          "found": true,
+          "hidden": "loaded later"
+        },
+        {
+          "url": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+          "for": "region",
+          "text": "You may, however, explicitly use our US API endpoint",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Berget AI",
@@ -1278,7 +1587,9 @@
       "sources": [
         "https://berget.ai/about",
         "https://tech.eu/2026/02/02/swedish-startup-berget-ai-lands-2-1m-as-demand-grows-for-sovereign-ai-in-europe/",
-        "https://berget.ai/en/terms"
+        "https://berget.ai/en/terms",
+        "https://berget.ai/",
+        "https://berget.ai/models"
       ],
       "status": "listed",
       "labels": [],
@@ -1295,7 +1606,44 @@
         "hostingProof": "https://berget.ai/about",
         "scope": "AI inference API",
         "checked": "2026-12-01"
-      }
+      },
+      "quotes": [
+        {
+          "url": "https://berget.ai/en/terms",
+          "for": "company",
+          "text": "These Terms of Service govern the use of Services provided by Berget AI AB, a Swedish limited liability company with Organizational Number 559504-7522 with address Urvädersgränd 5, 117 45 Stockholm, Sweden",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://berget.ai/about",
+          "for": "hosting",
+          "text": "Our own hardware, in Swedish data centres, under EU law.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://berget.ai/",
+          "for": "ai",
+          "text": "Open models running under Swedish jurisdiction with zero data retention.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://berget.ai/models",
+          "for": "ai",
+          "text": "Leading open models, hosted in Sweden",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://berget.ai/en/terms",
+          "for": "other",
+          "text": "For the avoidance of doubt - Berget will never store any of the actual prompt content used as model input, or any of the output content generated by the LLMs we host.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Melious",
@@ -1379,7 +1727,30 @@
         ],
         "checked": "2026-12-01"
       },
-      "hostOptions": ["region"]
+      "hostOptions": ["region"],
+      "quotes": [
+        {
+          "url": "https://nebius.com",
+          "for": "company",
+          "text": "© 2026 Nebius B.V.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://docs.nebius.com/overview/regions.md",
+          "for": "hosting",
+          "text": "`eu-north1`: Finland",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://docs.nebius.com/overview/regions.md",
+          "for": "hosting",
+          "text": "`us-central1`: Kansas City, Missouri, US",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "OVHcloud AI Endpoints",
@@ -1520,7 +1891,16 @@
         "c": "unk",
         "t": "Not named"
       },
-      "hostOptions": ["selfhost"]
+      "hostOptions": ["selfhost"],
+      "quotes": [
+        {
+          "url": "https://lingvanex.com/",
+          "for": "other",
+          "text": "On-premise Speech Recognition is a technology installed and operated locally on a company’s own servers.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "DeepL",
@@ -1530,14 +1910,17 @@
       "legal": "🇩🇪",
       "link": "https://www.deepl.com",
       "cats": ["translation"],
-      "provider": "DeepL’s own data centres and AWS; moving to AWS during 2026",
+      "provider": "DeepL’s own servers (Germany, Iceland) and Amazon Web Services; customer data also processed on AWS since 20 May 2026",
       "providerCountry": "mixed",
-      "location": "eu + us/apac possible by default",
+      "location": "eu + us and japan possible by default (AWS regions)",
       "selfHost": "no",
-      "sov": 2,
+      "sov": 1,
       "sources": [
         "https://support.deepl.com/hc/en-us/articles/26380849099932",
-        "https://www.deepl.com/en/publisher"
+        "https://www.deepl.com/en/publisher",
+        "https://www.deepl.com/en/pro-license",
+        "https://www.heise.de/en/news/DeepL-German-translation-service-now-relies-on-AWS-11297583.html",
+        "https://www.deepl.com/en/blog/expanding-deepl-data-infrastructure"
       ],
       "status": "listed",
       "labels": [],
@@ -1550,7 +1933,93 @@
       "about": "Translation of text and whole documents, plus writing help, built on DeepL's own AI models. Widely used by businesses that need accurate translations between European languages.",
       "company": "DeepL SE",
       "hostOptions": ["region"],
-      "regionChoice": "Europe, US or Asia-Pacific by default; a fixed region on some plans"
+      "regionChoice": "No choice by default: AWS regions worldwide (including the EU, US and Japan); a fixed region only with special contracts, e.g. Enterprise",
+      "quotes": [
+        {
+          "url": "https://www.deepl.com/en/pro-license",
+          "for": "company",
+          "text": "DeepL SE, Maarweg 165, 50825 Cologne, Germany",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.deepl.com/en/publisher",
+          "for": "company",
+          "text": "Amtsgericht Köln, HRB 104617",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.heise.de/en/news/DeepL-German-translation-service-now-relies-on-AWS-11297583.html",
+          "for": "hosting",
+          "text": "From May 20, the Cologne-based translation service DeepL will no longer process customer data exclusively on its servers in Germany and Iceland.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.heise.de/en/news/DeepL-German-translation-service-now-relies-on-AWS-11297583.html",
+          "for": "hosting",
+          "text": "The company will supplement its infrastructure with the cloud services of US provider Amazon Web Services (AWS).",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.deepl.com/en/pro-license",
+          "for": "hosting",
+          "text": "DeepL may process Content, Processed Content and Customer Training Data on its servers as well as on technical infrastructure owned and/or operated by third party cloud providers.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.deepl.com/en/blog/expanding-deepl-data-infrastructure",
+          "for": "hosting",
+          "text": "We will no longer process data exclusively within Europe",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.deepl.com/en/blog/expanding-deepl-data-infrastructure",
+          "for": "hosting",
+          "text": "We are adding AWS as a sub-processor to support global scale and performance",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.heise.de/en/news/DeepL-German-translation-service-now-relies-on-AWS-11297583.html",
+          "for": "region",
+          "text": "By default, DeepL will process user content worldwide in various AWS regions, including the EU, the USA, and Japan.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.heise.de/en/news/DeepL-German-translation-service-now-relies-on-AWS-11297583.html",
+          "for": "region",
+          "text": "Only customers with special sales contracts, such as enterprise subscribers, will have the option to select a fixed region for data processing.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.deepl.com/en/pro-license",
+          "for": "region",
+          "text": "DeepL has the right to determine the location of data processing.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.deepl.com/en/pro-license",
+          "for": "ai",
+          "text": "The third party data processing may utilise DeepL's proprietary models, hosted on a DeepL environment on the third party technical infrastructure.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.deepl.com/en/blog/expanding-deepl-data-infrastructure",
+          "for": "region",
+          "text": "If customers have specific requirements for data residency, we will work with them to configure solutions that mean their data never leaves Europe.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Fair Text",
@@ -1573,7 +2042,30 @@
       "ai": {
         "c": "unk",
         "t": "Not named"
-      }
+      },
+      "quotes": [
+        {
+          "url": "https://fair-text.com/datenschutz",
+          "for": "company",
+          "text": "laizee.ai GmbH · Wilhelm-Plum-Str. 8 · 52134 Herzogenrath",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://fair-text.com/datenschutz",
+          "for": "hosting",
+          "text": "Wir hosten die Inhalte unserer Website bei folgendem Anbieter: IONOS",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://fair-text.com/datenschutz",
+          "for": "hosting",
+          "text": "Anbieter ist die IONOS SE, Elgendorfer Str. 57, 56410 Montabaur (nachfolgend IONOS).",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "TRIADE-COPILOT",
@@ -1714,7 +2206,16 @@
       "ai": {
         "c": "us",
         "t": "OpenAI and Anthropic"
-      }
+      },
+      "quotes": [
+        {
+          "url": "https://thesify.ai/",
+          "for": "ai",
+          "text": "Two AI models, from OpenAI and Anthropic, check each other’s points, so one model’s blind spot doesn’t end up in your feedback.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Acemate",
@@ -1822,7 +2323,37 @@
         "scope": "AI infrastructure",
         "checked": "2026-12-03"
       },
-      "company": "AI Iron AB"
+      "company": "AI Iron AB",
+      "quotes": [
+        {
+          "url": "https://airon.ai/legal/terms-and-conditions",
+          "for": "company",
+          "text": "AI Iron AB and Airon.ai, hereafter referred to as \"the Company\", is committed to protecting the privacy and security of your personal information.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.mynewsdesk.com/se/airon/pressreleases/airon-secures-investment-from-meanings-capital-partners-to-accelerate-the-development-of-sovereign-european-ai-3455474",
+          "for": "company",
+          "text": "Swedish tech company Airon has secured a strategic investment from Paris based Meanings Capital Partners via its Meanings Infrastructure Fund to accelerate the development of its AI data centre cluster infrastructure, thus contributing to securing sovereign compute capacity in Europe.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://airon.ai",
+          "for": "hosting",
+          "text": "That means we design, build, own and operate the data centers, servers, networks and GPU infrastructure that power our platform.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://airon.ai",
+          "for": "hosting",
+          "text": "We design, build and operate vertically integrated AI factories in Sweden.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Aleph Alpha",
@@ -1972,7 +2503,30 @@
         "proofUrls": ["https://www.apheris.com"],
         "checked": "2026-12-01"
       },
-      "hostOptions": ["selfhost"]
+      "hostOptions": ["selfhost"],
+      "quotes": [
+        {
+          "url": "https://www.apheris.com",
+          "for": "company",
+          "text": "© 2026 Apheris AI GmbH.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.apheris.com",
+          "for": "hosting",
+          "text": "Every computation runs inside your own environment. Your raw data is never pooled, copied, or transferred.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.apheris.com",
+          "for": "ai",
+          "text": "Apheris Foundry is how models reach your programs: customized, embedded in workflows, running in your environment.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "AI Verse",
@@ -2002,7 +2556,44 @@
         "scope": "Sovereign SaaS (on-premise is customer-run); the website itself runs on Google Cloud in Belgium",
         "checked": "2026-12-03"
       },
-      "hostOptions": ["selfhost"]
+      "hostOptions": ["selfhost"],
+      "quotes": [
+        {
+          "url": "https://ai-verse.com/legal/notice/",
+          "for": "company",
+          "text": "SIREN: 879 981 983, registered with the Antibes Trade and Companies Register",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-verse.com",
+          "for": "hosting",
+          "text": "Run by AI Verse on Scaleway, under French jurisdiction.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-verse.com",
+          "for": "hosting",
+          "text": "Train or retrain your models on your own infrastructure or on a sovereign cloud hosted in France.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-verse.com",
+          "for": "ai",
+          "text": "A procedural engine keeps control of the scene and of exact labels; generative AI adds richer environments and textures; a sensor model makes each image look like your camera's.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-verse.com/legal/notice/",
+          "for": "other",
+          "text": "The site is hosted on Google Cloud, in the europe-west1 region (Belgium, European Union)",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Retresco",
@@ -2123,7 +2714,44 @@
         "t": "elbic's own voice models"
       },
       "about": "Voice AI building blocks for developers: live voice conversations, text-to-speech in 24 languages, speech-to-text and background-noise removal. Self-serve API keys with per-minute pricing.",
-      "hostOptions": ["selfhost-partly"]
+      "hostOptions": ["selfhost-partly"],
+      "quotes": [
+        {
+          "url": "https://elbic.com/imprint",
+          "for": "company",
+          "text": "KugelAudio GmbH · Operator of the elbic brand · Rosenthaler Str. 36 10178 Berlin",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://elbic.com/imprint",
+          "for": "company",
+          "text": "Amtsgericht Charlottenburg HRB 277989 B",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://elbic.com/",
+          "for": "hosting",
+          "text": "EU Sovereign Cloud hosting is included at standard text-to-speech rates for EU/EEA customers.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://www.eu-startups.com/2026/11/yc-backed-elbic-raises-e2-7-million-to-keep-european-customer-calls-off-us-servers-with-sovereign-voice-ai/",
+          "for": "ai",
+          "text": "Founded in 2025 by Victor Presber and Kajo Kratzenstein, elbic builds its own speech models for telecom operators and contact centre vendors who want to keep customer call data off US servers.",
+          "checked": "2026-12-04",
+          "found": null
+        },
+        {
+          "url": "https://elbic.com/",
+          "for": "other",
+          "text": "Run text-to-speech in your own data centre with an Enterprise deployment.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "nextesy",
@@ -2149,7 +2777,16 @@
       "ai": {
         "c": "unk",
         "t": "Not named"
-      }
+      },
+      "quotes": [
+        {
+          "url": "https://nextesy.com/",
+          "for": "company",
+          "text": "nextesy AG · Bändliweg 20 · 8048 Zürich",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Permut",
@@ -2422,7 +3059,42 @@
         "c": "mixed",
         "t": "Anthropic Claude (US company), Mistral AI (French company), Berget (Swedish company), ElevenLabs (US company)"
       },
-      "company": "NorthWind Labs AB"
+      "company": "NorthWind Labs AB",
+      "quotes": [
+        {
+          "url": "https://pluggdax.se/sv/privacy/",
+          "for": "company",
+          "text": "NorthWind Labs AB (org.nr 559473-1332), St Olofsgatan 45 C, 521 35 Falköping, är personuppgiftsansvarig för Pluggdax.",
+          "checked": "2026-12-16",
+          "found": true
+        },
+        {
+          "url": "https://pluggdax.se/sv/privacy/",
+          "text": "drift, lagring, inloggning och e-postutskick (inom EU)",
+          "for": "hosting",
+          "checked": "2026-12-16",
+          "found": true
+        },
+        {
+          "for": "hosting",
+          "text": "Pluggdax runs on Amazon Web Services in the EU, mostly in Stockholm (one storage bucket is in Frankfurt).",
+          "confirmed": "2026-12-16",
+          "note": "the Atlas publisher runs Pluggdax"
+        },
+        {
+          "url": "https://pluggdax.se/sv/privacy/",
+          "text": "AI-tjänster som skapar övningar, läser in text från bilder och dokument, översätter ord och bedömer svar (inom EU och i USA)",
+          "for": "ai",
+          "checked": "2026-12-16",
+          "found": true
+        },
+        {
+          "for": "ai",
+          "text": "AI features use Anthropic Claude (US), Mistral AI (France) and Berget (Sweden); voice mode uses ElevenLabs (US).",
+          "confirmed": "2026-12-16",
+          "note": "the Atlas publisher runs Pluggdax"
+        }
+      ]
     },
     {
       "name": "Legora",
@@ -2550,7 +3222,44 @@
         "eu": "Scaleway (French company; AI processing only, doesn't store customer data); DCAI (Danish company; inference, training and GPU capacity)",
         "us": "Microsoft Azure (US company; servers in the Netherlands, Ireland and Sweden)"
       },
-      "sourcesVerified": "2026-12-01"
+      "sourcesVerified": "2026-12-01",
+      "quotes": [
+        {
+          "url": "https://corti.ai/legal/master-terms-of-service-corti-models",
+          "for": "company",
+          "text": "Corti ApS, a corporation organized and existing under the laws of Denmark, having its principal office at Kuglegårdsvej 2, 2nd floor, 1434 Copenhagen K, Denmark, with company registration number 35669825",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://corti.ai/legal/subprocessors/eu",
+          "for": "hosting",
+          "text": "Microsoft Azure · Netherlands, Ireland, Sweden, EU (EU instance) · Cloud hosting services.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://corti.ai/legal/subprocessors/eu",
+          "for": "hosting",
+          "text": "Scaleway · France, The Netherlands, Germany and Sweden · Cloud infrastructure provider used for AI processing activities within the EU only and it will not be used for hosting or storing customer data.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://corti.ai/legal/subprocessors/eu",
+          "for": "hosting",
+          "text": "DCAI · Denmark · Inference, Training, AI processing, GPU capacity",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://corti.ai/legal/subprocessors/eu",
+          "for": "ai",
+          "text": "Speechmatics · Ireland · Supplementary speech recognition capability used for limited language support and performance validation of Corti’s proprietary speech recognition models.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Dust",
@@ -2730,7 +3439,44 @@
       },
       "about": "Cleans up speech audio in real time, removing noise and improving clarity from ordinary microphones. Developers add it to voice apps and voice agents through an API or SDK.",
       "hostOptions": ["selfhost"],
-      "company": "ai-coustics GmbH"
+      "company": "ai-coustics GmbH",
+      "quotes": [
+        {
+          "url": "https://ai-coustics.com/legal/legal-notice",
+          "for": "company",
+          "text": "Trade Register: HRB 237856 B, Berlin Amtsgericht Charlottenburg",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-coustics.com/legal/sub-processors",
+          "for": "hosting",
+          "text": "Amazon Web Services · Hosting, database, queues · All backend data · Frankfurt, Germany (eu-central-1) — inside EEA",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-coustics.com/legal/privacy-policy",
+          "for": "hosting",
+          "text": "our SDK processes audio on your own infrastructure. That audio never reaches us.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-coustics.com/legal/privacy-policy",
+          "for": "ai",
+          "text": "If you use the transcription view, your audio is sent to Soniox, Inc. to produce a transcript.",
+          "checked": "2026-12-04",
+          "found": true
+        },
+        {
+          "url": "https://ai-coustics.com/legal/privacy-policy",
+          "for": "ai",
+          "text": "The audio is sent to our compute provider Modal, Inc. in the United States, analyzed in transit and returned to you.",
+          "checked": "2026-12-04",
+          "found": true
+        }
+      ]
     },
     {
       "name": "Reson8",
@@ -2896,11 +3642,87 @@
       "evidence": "policy",
       "ai": {
         "c": "open",
-        "t": "Open models (gpt-oss, Qwen, Mistral Small, Llama) on its own GPUs; OVHcloud in France for extra capacity"
+        "t": "Open models (Qwen, DeepSeek, Gemma, gpt-oss, Mistral Small, Llama, Nemotron and others) on its own GPUs; OVHcloud in France for extra capacity"
       },
       "about": "An API for running open AI models on GPUs the company owns in Norway. Prompts are not stored by default and never used for training. Cloudflare (US) only serves the website, DNS and account emails; API traffic goes straight to its server in Norway.",
       "hostOptions": ["region"],
-      "regionChoice": "Norway-only keys on request (otherwise Norway or France)"
+      "regionChoice": "Norway-only keys on request (otherwise Norway or France)",
+      "quotes": [
+        {
+          "url": "https://loynd.no/privacy/",
+          "for": "company",
+          "text": "Lindeman Technologies AS (Norwegian company number 938 193 045) is the data controller for personal data processed in connection with loynd.no, user accounts, and billing.",
+          "checked": "2026-12-07",
+          "found": true,
+          "archive": {
+            "url": "https://web.archive.org/web/20261204124933/https://loynd.no/privacy/",
+            "date": "2026-12-04",
+            "of": "a17ff2c111"
+          }
+        },
+        {
+          "url": "https://loynd.no/privacy/",
+          "for": "hosting",
+          "text": "all model inference runs in Norway and the EU/EEA, on our own GPU servers in Norway and on OVHcloud AI Endpoints in France (EU), under contractual zero data retention and no training.",
+          "checked": "2026-12-07",
+          "found": true,
+          "archive": {
+            "url": "https://web.archive.org/web/20261204124933/https://loynd.no/privacy/",
+            "date": "2026-12-04",
+            "of": "51f251c657"
+          }
+        },
+        {
+          "url": "https://loynd.no/trust",
+          "for": "region",
+          "text": "A Norway-only key only ever runs on our own GPUs in Norway.",
+          "checked": "2026-12-07",
+          "found": true,
+          "archive": {
+            "url": "https://web.archive.org/web/20261204125005/https://loynd.no/trust",
+            "date": "2026-12-04",
+            "of": "81156a5a63"
+          }
+        },
+        {
+          "url": "https://loynd.no/trust",
+          "for": "other",
+          "text": "api.loynd.no is a plain DNS record pointing straight at our server in Norway, so Cloudflare does not forward, terminate or see API traffic.",
+          "checked": "2026-12-07",
+          "found": true,
+          "archive": {
+            "url": "https://web.archive.org/web/20261204125005/https://loynd.no/trust",
+            "date": "2026-12-04",
+            "of": "21b9418952"
+          }
+        },
+        {
+          "url": "https://loynd.no/",
+          "for": "ai",
+          "text": "Use the free model once your account is confirmed, pin concrete open-weight models (such as DeepSeek-V4.1-Flash-1017, Gemma 4, and Qwen3.5-397B), or let low, medium, and high track current open models automatically.",
+          "checked": "2026-12-07",
+          "found": true
+        },
+        {
+          "url": "https://loynd.no/",
+          "for": "ai",
+          "text": "Concrete models available directly: · Qwen3.8-27B · free · laguna-xs-2.1 · gpt-oss-20b · Qwen3.5-9B · nemotron3-nano-30b · Mistral-Small-3.2-24B-Instruct-2506 · gemma-4-26b-a4b · gpt-oss-120b · nemotron3-omni-30b · qwen3-vl-30b-a3b · DeepSeek-V4.1-Flash-1017 · qwen3.6-35b-a3b · Qwen3.6-27B · Qwen3.8-27B · Qwen3.5-397B-A17B · Meta-Llama-3_3-70B-Instruct",
+          "checked": "2026-12-07",
+          "found": true
+        },
+        {
+          "url": "https://loynd.no/",
+          "for": "ai",
+          "text": "Live tiers always use Apache-2.0 or MIT models.",
+          "checked": "2026-12-07",
+          "found": true,
+          "archive": {
+            "url": "https://web.archive.org/web/20261204125046/https://loynd.no/",
+            "date": "2026-12-04",
+            "of": "93f4eef254"
+          }
+        }
+      ]
     },
     {
       "name": "EUrouter",

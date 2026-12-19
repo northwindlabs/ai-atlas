@@ -1,7 +1,17 @@
 'use client';
 
 import { useState } from 'react';
-import { EV, Item, host, isFullyEU, isUnk, prettyLoc } from '../../lib/atlas';
+import {
+  EV,
+  Item,
+  Quote,
+  QuoteFor,
+  highlightUrl,
+  host,
+  isFullyEU,
+  isUnk,
+  prettyLoc,
+} from '../../lib/atlas';
 import { LinkedText, XLink, useAtlas } from './AtlasContext';
 import { track } from '../../lib/track';
 
@@ -23,9 +33,160 @@ function sourceLabel(s: string) {
   }
 }
 
+const formatDate = (date: string) =>
+  new Date(date).toLocaleDateString('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  });
+
+/** The exact sentences behind one fact, opened from a small button next to it. */
+function Proof({
+  quotes,
+  name,
+  need = false,
+}: {
+  quotes: Quote[];
+  name: string;
+  /** Show "quote needed" when nothing backs this fact yet. */
+  need?: boolean;
+}) {
+  const [open, setOpen] = useState(false);
+  if (!quotes.length)
+    return need ? (
+      <>
+        {' '}
+        <span
+          className="qneed"
+          title="No exact sentence from a source backs this fact yet"
+        >
+          quote needed
+        </span>
+      </>
+    ) : null;
+  const anyMissing = quotes.some((quote) => quote.found === false);
+  return (
+    <>
+      {' '}
+      <button
+        type="button"
+        className={`qbtn${anyMissing ? ' warn' : ''}`}
+        aria-expanded={open}
+        onClick={() => {
+          if (!open) track(`quote/${name}`);
+          setOpen(!open);
+        }}
+      >
+        {anyMissing ? '⚠ ' : '“ '}
+        {open
+          ? 'Hide'
+          : quotes.length > 1
+            ? `${quotes.length} sources`
+            : 'Source'}
+      </button>
+      {open && (
+        <ul className="quotes">
+          {quotes.map((quote) => (
+            <li
+              key={quote.text}
+              className={quote.found === false ? 'warn' : ''}
+            >
+              {/* Statements given by the company are our wording, approved by
+                  them, so they get no quotation marks. */}
+              {quote.url ? (
+                <q>{quote.text}</q>
+              ) : (
+                <p className="qtext">{quote.text}</p>
+              )}
+              {quote.url ? (
+                <a
+                  href={highlightUrl(quote.url, quote.text)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => track(`source/${name}`)}
+                >
+                  {quote.hidden ? 'Open' : 'Show on'} {host(quote.url)} ↗
+                </a>
+              ) : null}
+              {quote.url && quote.hidden && (
+                <small className="qstat">
+                  {quote.hidden === 'loaded later'
+                    ? 'The page builds this part after it opens'
+                    : quote.hidden === 'hidden content'
+                      ? 'Not visible when the page opens'
+                      : `It's in ${quote.hidden} on the page`}
+                  , so it can&apos;t be highlighted.
+                  {quote.where ? ` To find it: ${quote.where}.` : ''}
+                </small>
+              )}
+              {quote.url && !quote.hidden && quote.where && (
+                <small className="qstat">On the page: {quote.where}</small>
+              )}
+              {!quote.url && quote.confirmed && (
+                <small className="qstat">
+                  ✉ Given by the company directly to the European AI Atlas, in
+                  writing{quote.note ? ` (${quote.note})` : ''} ·{' '}
+                  {formatDate(quote.confirmed)}. Its public pages say this only
+                  in general terms.
+                </small>
+              )}
+              {quote.checked && quote.found === true && (
+                <small className="qstat">
+                  ✓ Word for word on the page · {formatDate(quote.checked)}
+                </small>
+              )}
+              {quote.checked && quote.found === false && (
+                <small className="qstat warn">
+                  ⚠ We couldn&apos;t find this sentence on the page on{' '}
+                  {formatDate(quote.checked)}. The page may have changed, so
+                  this fact needs re-checking.
+                  {quote.archive && (
+                    <>
+                      {' '}
+                      <a
+                        href={quote.archive.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        See the archived copy from{' '}
+                        {formatDate(quote.archive.date)} ↗
+                      </a>
+                    </>
+                  )}
+                </small>
+              )}
+              {quote.checked && quote.found === null && (
+                <small className="qstat">
+                  Not checked automatically: the site blocks automated checks.
+                  {quote.archive && (
+                    <>
+                      {' '}
+                      <a
+                        href={quote.archive.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Archived copy from {formatDate(quote.archive.date)} ↗
+                      </a>
+                    </>
+                  )}
+                </small>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
 export function ServiceDetails({ i }: { i: Item }) {
   const { items, categories, checked, linker, showPreview } = useAtlas();
   const [corr, setCorr] = useState(false);
+  const quotesFor = (fact: QuoteFor) =>
+    (i.quotes || []).filter((quote) => quote.for === fact);
+  // Only cards that have started getting quotes show what's still missing.
+  const hasQuotes = (i.quotes?.length ?? 0) > 0;
   const ev = EV[i.evidence] || EV.none;
   const siblings = i.company
     ? items.filter((x) => x !== i && x.company === i.company)
@@ -46,7 +207,10 @@ export function ServiceDetails({ i }: { i: Item }) {
       {i.about && (
         <div className="sec">
           <h4>What it does</h4>
-          <p className="about">{i.about}</p>
+          <p className="about">
+            {i.about}
+            <Proof quotes={quotesFor('other')} name={i.name} />
+          </p>
         </div>
       )}
 
@@ -105,11 +269,25 @@ export function ServiceDetails({ i }: { i: Item }) {
             ) : (
               <span className="unk">Not checked yet</span>
             )}
+            {!i.parent && (
+              <Proof
+                quotes={quotesFor('company')}
+                name={i.name}
+                need={hasQuotes && !isUnk(i.legal)}
+              />
+            )}
           </dd>
           {i.parent && (
             <>
               <dt>Company</dt>
-              <dd>{i.parent}</dd>
+              <dd>
+                {i.parent}
+                <Proof
+                  quotes={quotesFor('company')}
+                  name={i.name}
+                  need={hasQuotes}
+                />
+              </dd>
             </>
           )}
         </dl>
@@ -147,6 +325,11 @@ export function ServiceDetails({ i }: { i: Item }) {
                   ` ${i.providerCountry}`}
               </>
             )}
+            <Proof
+              quotes={quotesFor('hosting')}
+              name={i.name}
+              need={hasQuotes && !isUnk(i.provider)}
+            />
           </dd>
           <dt>AI processed by</dt>
           <dd>
@@ -155,11 +338,23 @@ export function ServiceDetails({ i }: { i: Item }) {
             ) : (
               <LinkedText text={i.ai.t} self={i.name} />
             )}
+            <Proof
+              quotes={quotesFor('ai')}
+              name={i.name}
+              need={hasQuotes && i.ai.c !== 'unk'}
+            />
           </dd>
           {i.regionChoice && (
             <>
               <dt>Region choice</dt>
-              <dd>{i.regionChoice}</dd>
+              <dd>
+                {i.regionChoice}
+                <Proof
+                  quotes={quotesFor('region')}
+                  name={i.name}
+                  need={hasQuotes}
+                />
+              </dd>
             </>
           )}
           <dt>Self-hosting</dt>
