@@ -69,6 +69,8 @@ function checkQuote(item, name, quote) {
     err(name, 'quote text must be 10–400 characters');
   if (quote.checked !== undefined && !DATE.test(quote.checked))
     err(name, 'quote "checked" must be a YYYY-MM-DD date');
+  if (quote.reviewed !== undefined && !DATE.test(quote.reviewed))
+    err(name, 'quote "reviewed" must be a YYYY-MM-DD date');
   if (quote.found !== undefined && ![true, false, null].includes(quote.found))
     err(name, 'quote "found" must be true, false or null');
   if (!QUOTE_FOR.includes(quote.for))

@@ -1704,7 +1704,8 @@
       "cats": ["inference"],
       "provider": "Nebius",
       "providerCountry": "🇳🇱",
-      "location": "eu (FI, ES, FR), uk, us, il, is: customer choice",
+      "location": "eu (FI, ES, FR), uk, us, il, is",
+      "regionChoice": "You choose the region for each project or resource: EU (Finland, Spain, France), UK, US, Israel or Iceland",
       "selfHost": "no",
       "sov": 3,
       "sources": [
@@ -1713,7 +1714,7 @@
       ],
       "status": "listed",
       "labels": [],
-      "parent": "Nebius B.V. (site footer)",
+      "parent": "Nebius B.V.",
       "evidence": "policy",
       "ai": {
         "c": "open",

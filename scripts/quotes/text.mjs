@@ -8,6 +8,15 @@ const ENTITIES = {
   quot: '"',
   apos: "'",
   nbsp: ' ',
+  // Typographic ones that sites write as names, e.g. "&ndash;" on Zendesk help pages.
+  ndash: '–',
+  mdash: '—',
+  lsquo: '‘',
+  rsquo: '’',
+  ldquo: '“',
+  rdquo: '”',
+  hellip: '…',
+  shy: '',
 };
 
 /** Turns HTML entities like &amp; and &#39; into characters. */
@@ -28,6 +37,8 @@ export function normalise(text) {
     text
       .replace(/<(script|style|noscript)[\s\S]*?<\/\1>/gi, ' ')
       .replace(/<[^>]+>/g, ' ')
+      // Markdown pages: "[link text](address)" reads as "link text".
+      .replace(/\[([^\]]*)\]\([^)\s]*\)/g, '$1')
   )
     .replace(/[‘’]/g, "'")
     .replace(/[“”]/g, '"')

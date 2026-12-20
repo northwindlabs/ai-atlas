@@ -40,6 +40,13 @@ const formatDate = (date: string) =>
     year: 'numeric',
   });
 
+/** "Show source ▾", "Show 3 sources ▾" or "Hide ▴": says there is something to open. */
+function proofButtonLabel(isOpen: boolean, quoteCount: number) {
+  if (isOpen) return 'Hide ▴';
+  if (quoteCount > 1) return `Show ${quoteCount} sources ▾`;
+  return 'Show source ▾';
+}
+
 /** The exact sentences behind one fact, opened from a small button next to it. */
 function Proof({
   quotes,
@@ -77,12 +84,8 @@ function Proof({
           setOpen(!open);
         }}
       >
-        {anyMissing ? '⚠ ' : '“ '}
-        {open
-          ? 'Hide'
-          : quotes.length > 1
-            ? `${quotes.length} sources`
-            : 'Source'}
+        {anyMissing ? '⚠ ' : ''}
+        {proofButtonLabel(open, quotes.length)}
       </button>
       {open && (
         <ul className="quotes">
@@ -133,6 +136,11 @@ function Proof({
               {quote.checked && quote.found === true && (
                 <small className="qstat">
                   ✓ Word for word on the page · {formatDate(quote.checked)}
+                </small>
+              )}
+              {quote.reviewed && (
+                <small className="qstat">
+                  ✓ Reviewed by hand · {formatDate(quote.reviewed)}
                 </small>
               )}
               {quote.checked && quote.found === false && (

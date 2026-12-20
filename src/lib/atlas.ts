@@ -95,6 +95,11 @@ export interface Quote {
   note?: string;
   /** Set by `npm run check:quotes -- --write`: the last automatic check. */
   checked?: string;
+  /**
+   * The day a person read this quote against the card's claim and confirmed
+   * it, in the Atlas review. Set by the review's apply step.
+   */
+  reviewed?: string;
   /** true: on the page word for word. false: not found. null: the site blocked the check. */
   found?: boolean | null;
 }
