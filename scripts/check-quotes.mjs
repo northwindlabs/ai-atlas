@@ -106,15 +106,25 @@ console.log(
       : '\nNo Chrome found: pages that need JavaScript need a browser. Set CHROME_PATH or run locally.')
 );
 
+/** Writes the atlas with what this run found on each quote. */
+function saveAtlas() {
+  writeFileSync(ATLAS_FILE, JSON.stringify(atlas, null, 2) + '\n');
+}
+
+// The check results are saved before the archive step, which can be slow when
+// the archive is busy: stopping it then loses only the archive copies.
 if (shouldWrite) {
-  if (!args.includes('--no-archive'))
+  saveAtlas();
+  console.log(
+    'Saved the results in atlas.json (run prettier before committing).'
+  );
+  if (!args.includes('--no-archive')) {
     await archiveQuotes(
       quotesToCheck.map(({ quote }) => quote),
       builtByJavaScript
     );
-  writeFileSync(ATLAS_FILE, JSON.stringify(atlas, null, 2) + '\n');
-  console.log(
-    'Saved the results in atlas.json (run prettier before committing).'
-  );
+    saveAtlas();
+    console.log('Saved the archive copies in atlas.json.');
+  }
 }
 if (count.missing) process.exitCode = 1;

@@ -1,8 +1,10 @@
 // Copies of source pages in the Internet Archive (web.archive.org), so the
 // proof survives if a company changes its page. Gently: one copy per page, an
 // existing copy is reused when it already has the quotes, at most one new copy
-// per page a month, at most 10 saves per run. With a free archive.org account,
-// set IA_ACCESS_KEY and IA_SECRET_KEY for higher limits.
+// per page a month, at most 10 saves per run. When the archive keeps failing,
+// the run stops asking and leaves the rest for the next run. A copy whose
+// quotes couldn't be confirmed is checked again on later runs. With a free
+// archive.org account, set IA_ACCESS_KEY and IA_SECRET_KEY for higher limits.
 
 import { createHash } from 'node:crypto';
 import { contains, normalise } from './text.mjs';
@@ -10,6 +12,10 @@ import { BOT_WALL, USER_AGENT, render } from './pages.mjs';
 
 const MAX_SAVES_PER_RUN = 10;
 const PAUSE_BETWEEN_SAVES = 8000;
+// A new copy can often only be read a minute or so after it was saved.
+const WAIT_BEFORE_READING_NEW_COPY_AGAIN = 60000;
+// The archive is busy or blocking us: stop asking after this many failures in a row.
+const MAX_ARCHIVE_FAILURES_IN_A_ROW = 3;
 const ONE_MONTH = 30 * 24 * 3600 * 1000;
 const ARCHIVE_AUTHORIZATION =
   process.env.IA_ACCESS_KEY && process.env.IA_SECRET_KEY
@@ -75,6 +81,19 @@ async function copyHas(timestamp, url, quoteTexts, builtByJavaScript) {
   );
 }
 
+/** Like copyHas, for a copy just saved: if it can't be read yet, waits a minute and tries once more. */
+async function newCopyHas(timestamp, url, quoteTexts, builtByJavaScript) {
+  const foundInCopy = await copyHas(
+    timestamp,
+    url,
+    quoteTexts,
+    builtByJavaScript
+  );
+  if (foundInCopy) return foundInCopy;
+  await sleep(WAIT_BEFORE_READING_NEW_COPY_AGAIN);
+  return copyHas(timestamp, url, quoteTexts, builtByJavaScript);
+}
+
 /** Save Page Now with an account: starts a job and waits for it. */
 async function saveWithAccount(url) {
   const response = await fetch('https://web.archive.org/save', {
@@ -137,15 +156,17 @@ function attach(quotes, timestamp, foundInCopy) {
       };
 }
 
-/** Quotes found on their live page without a copy of their text, by page. */
+/**
+ * Quotes found on their live page without a confirmed copy of their text, by
+ * page: no copy yet, a copy of older text, or a copy that couldn't be read.
+ */
 function quotesNeedingACopy(quotes) {
   const byPage = new Map();
+  const hasConfirmedCopy = (quote) =>
+    quote.archive?.of === fingerprint(quote.text) &&
+    quote.archive.verified !== false;
   for (const quote of quotes)
-    if (
-      quote.url &&
-      quote.found === true &&
-      quote.archive?.of !== fingerprint(quote.text)
-    )
+    if (quote.url && quote.found === true && !hasConfirmedCopy(quote))
       byPage.set(quote.url, [...(byPage.get(quote.url) || []), quote]);
   return byPage;
 }
@@ -159,7 +180,16 @@ export async function archiveQuotes(quotes, builtByJavaScript) {
   if (pages.size) console.log(`\nArchive: ${pages.size} page(s) need a copy`);
 
   let saves = 0;
+  let failuresInARow = 0;
+  let pagesLeft = pages.size;
   for (const [url, pageQuotes] of pages) {
+    if (failuresInARow >= MAX_ARCHIVE_FAILURES_IN_A_ROW) {
+      console.log(
+        `◷  The archive failed ${failuresInARow} times in a row (busy or blocking): ${pagesLeft} page(s) left for the next run`
+      );
+      break;
+    }
+    pagesLeft--;
     const quoteTexts = pageQuotes.map((quote) => quote.text);
     const needsChrome = builtByJavaScript.has(url);
 
@@ -200,12 +230,14 @@ export async function archiveQuotes(quotes, builtByJavaScript) {
     if (saves++) await sleep(PAUSE_BETWEEN_SAVES);
     timestamp = await saveCopy(url);
     if (!timestamp) {
+      failuresInARow++;
       console.log(
         `✗  ${url} · the archive couldn't save it (blocked or busy); next run`
       );
       continue;
     }
-    foundInCopy = await copyHas(timestamp, url, quoteTexts, needsChrome);
+    foundInCopy = await newCopyHas(timestamp, url, quoteTexts, needsChrome);
+    failuresInARow = foundInCopy ? 0 : failuresInARow + 1;
     attach(pageQuotes, timestamp, foundInCopy);
     const inCopy = quoteTexts.filter((quoteText) =>
       foundInCopy?.get(quoteText)

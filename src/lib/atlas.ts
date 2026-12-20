@@ -134,9 +134,34 @@ function fragmentFor(quote: string): string {
   return encodeFragment(quote);
 }
 
+// A raw Markdown copy of a docs page (Nebius serves pages as .md too).
+const MARKDOWN_PAGE = /\.md(?=$|[?#])/;
+
+/**
+ * A quote as readers see it. Quotes from a raw Markdown page keep its marks
+ * (`code`, * bullets) so the quote check finds them word for word; on the
+ * web page those marks aren't there, so they're left out here.
+ */
+export function readableQuoteText(
+  url: string | undefined,
+  text: string
+): string {
+  if (!url || !MARKDOWN_PAGE.test(url)) return text;
+  return text
+    .replace(/`/g, '')
+    .replace(/\*\*/g, '')
+    .replace(/(^|\s)\*\s+/g, '$1')
+    .trim();
+}
+
+/**
+ * The page with the quote highlighted. For a raw Markdown page, the normal
+ * web page instead: browsers can't highlight inside a .md file.
+ */
 export function highlightUrl(url: string, text: string): string {
-  const separator = url.includes('#') ? '' : '#';
-  return `${url}${separator}:~:text=${fragmentFor(text.trim())}`;
+  const pageUrl = url.replace(MARKDOWN_PAGE, '');
+  const separator = pageUrl.includes('#') ? '' : '#';
+  return `${pageUrl}${separator}:~:text=${fragmentFor(readableQuoteText(url, text).trim())}`;
 }
 
 export interface AtlasData {

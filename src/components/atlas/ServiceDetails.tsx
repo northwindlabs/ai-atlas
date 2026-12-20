@@ -11,6 +11,7 @@ import {
   isFullyEU,
   isUnk,
   prettyLoc,
+  readableQuoteText,
 } from '../../lib/atlas';
 import { LinkedText, XLink, useAtlas } from './AtlasContext';
 import { track } from '../../lib/track';
@@ -21,6 +22,25 @@ function Val({ v, unk = 'Not found yet' }: { v: string | null; unk?: string }) {
       <span className="unk">{v === 'unverified' ? 'Not verified' : unk}</span>
     );
   return <>{v}</>;
+}
+
+/**
+ * The sources no quote shows yet. A card with quotes already links each of
+ * their pages next to the fact, so those aren't listed twice. The pages a
+ * Fully European card was checked against are listed here too, once.
+ */
+function sourcesWithoutQuotes(item: Item) {
+  const quotedPages = new Set((item.quotes || []).map((quote) => quote.url));
+  const fullyEuropeanPages = item.fullyEuropean
+    ? [item.fullyEuropean.legalEntityProof, item.fullyEuropean.hostingProof]
+    : [];
+  const allSources = [...new Set([...item.sources, ...fullyEuropeanPages])];
+  return allSources.filter((source) => source && !quotedPages.has(source));
+}
+
+/** "Sources" on a card without quotes; "Other sources" when quotes show some of them. */
+function otherSourcesHeading(item: Item) {
+  return item.quotes?.length ? 'Other sources' : 'Sources';
 }
 
 function sourceLabel(s: string) {
@@ -97,7 +117,7 @@ function Proof({
               {/* Statements given by the company are our wording, approved by
                   them, so they get no quotation marks. */}
               {quote.url ? (
-                <q>{quote.text}</q>
+                <q>{readableQuoteText(quote.url, quote.text)}</q>
               ) : (
                 <p className="qtext">{quote.text}</p>
               )}
@@ -136,9 +156,11 @@ function Proof({
               {quote.checked && quote.found === true && (
                 <small className="qstat">
                   ✓ Word for word on the page · {formatDate(quote.checked)}
+                  {quote.reviewed &&
+                    ` · reviewed by hand ${formatDate(quote.reviewed)}`}
                 </small>
               )}
-              {quote.reviewed && (
+              {quote.reviewed && !(quote.checked && quote.found === true) && (
                 <small className="qstat">
                   ✓ Reviewed by hand · {formatDate(quote.reviewed)}
                 </small>
@@ -226,22 +248,8 @@ export function ServiceDetails({ i }: { i: Item }) {
         <div className="sec">
           <h4>Fully European</h4>
           <p className="about">
-            Covers: {i.fullyEuropean.scope}.{' '}
-            <a
-              href={i.fullyEuropean.legalEntityProof}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Legal entity proof
-            </a>{' '}
-            ·{' '}
-            <a
-              href={i.fullyEuropean.hostingProof}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Hosting proof
-            </a>
+            {/* Its pages are with the quotes below, or in Sources. */}
+            Covers: {i.fullyEuropean.scope}.
           </p>
         </div>
       )}
@@ -434,7 +442,7 @@ export function ServiceDetails({ i }: { i: Item }) {
       )}
 
       <div className="sec">
-        <h4>Sources</h4>
+        <h4>{otherSourcesHeading(i)}</h4>
         {i.sourcesVerified && (
           <p className="verified">
             ✓ Sources checked by the Atlas ·{' '}
@@ -449,9 +457,9 @@ export function ServiceDetails({ i }: { i: Item }) {
           <span className="evdot" style={{ background: ev[1] }} />
           Evidence: {ev[0]}
         </div>
-        {i.sources.length ? (
+        {sourcesWithoutQuotes(i).length ? (
           <ul className="srcs">
-            {i.sources.map((s) => (
+            {sourcesWithoutQuotes(i).map((s) => (
               <li key={s}>
                 <a
                   href={s}
@@ -465,6 +473,8 @@ export function ServiceDetails({ i }: { i: Item }) {
               </li>
             ))}
           </ul>
+        ) : i.quotes?.length ? (
+          <p className="corr">Every source is shown with its quote above.</p>
         ) : (
           <p className="corr">No public source found.</p>
         )}
