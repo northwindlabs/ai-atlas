@@ -1542,10 +1542,7 @@
       "location": "fr (Paris)",
       "selfHost": "no",
       "sov": 3,
-      "sources": [
-        "https://www.scaleway.com/en/generative-apis/",
-        "https://app.klang.ai/info/privacy.html"
-      ],
+      "sources": ["https://www.scaleway.com/en/generative-apis/"],
       "status": "listed",
       "labels": [],
       "parent": "Scaleway SAS, France",
