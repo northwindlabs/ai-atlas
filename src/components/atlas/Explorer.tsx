@@ -39,7 +39,7 @@ const SOV_DEFS: [string, string][] = [
   ['3', 'European-owned servers'],
   ['2', 'EU data, US-owned provider involved'],
   ['1', 'US by default'],
-  ['0', 'Hosting not found yet'],
+  ['0', 'Hosting not confirmed yet'],
   ['mixed', 'Multiple providers'],
   ['usproc', 'Some US processing'],
   ['region', 'Choose region'],
@@ -235,7 +235,7 @@ export default function Explorer({
     [n((i) => i.sov === 3), 'on European-owned servers', 's3'],
     [n((i) => i.sov === 2), 'EU data, US provider involved', 's2'],
     [n((i) => i.sov === 1), 'US by default', 's1'],
-    [n((i) => i.sov === 0), 'hosting not found yet', 's0'],
+    [n((i) => i.sov === 0), 'hosting not confirmed yet', 's0'],
   ];
 
   // ---- Preview popover -----------------------------------------------------

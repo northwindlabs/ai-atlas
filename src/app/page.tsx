@@ -262,11 +262,12 @@ export default function Home() {
               the default or the only way the service runs.
             </p>
             <p>
-              For providers we say both things: the company&apos;s home country
-              and where your data is processed. &ldquo;ElevenLabs (US company;
-              processed in the EU)&rdquo; means a US company running the service
-              on servers in Europe. Terms change, so we re-check every few
-              months.
+              Many European services run on someone else&apos;s servers. A card
+              names those providers with both their home country and where your
+              data is processed: &ldquo;Microsoft Azure (US company; processed
+              in the EU)&rdquo; means the service uses servers in Europe run by
+              a US company. Terms change, so we re-check regularly: the date of
+              the last check is at the top of the page and on each quote.
             </p>
           </div>
           <div>
@@ -303,6 +304,34 @@ export default function Home() {
               we&apos;ll update the card.
             </p>
           </div>
+          {/* For people choosing tools, not for the companies listed: the Atlas stays a fair comparison. */}
+          <div id="work-with-me">
+            <p className="kicker">04</p>
+            <h2>Work with me</h2>
+            <p>
+              Choosing AI tools for your organisation? I can help you find out
+              where a service really hosts your data, which company you sign
+              with, which AI models process your prompts, and which European
+              alternatives fit. I also build AI features: search, document
+              extraction, evaluation and backends.
+            </p>
+            <p>
+              Get in touch:{' '}
+              <a href="mailto:contact@aiatlas.eu">contact@aiatlas.eu</a> ·{' '}
+              <a
+                href="https://www.linkedin.com/in/elinfritiofsson"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+            </p>
+            <p>
+              Scores and facts can&apos;t be bought. I run one listed service
+              myself, Pluggdax, and it&apos;s rated by the same standards as
+              every other service.
+            </p>
+          </div>
         </section>
       </main>
 
@@ -314,6 +343,6 @@ export default function Home() {
 const SOV_TEXT: Record<3 | 2 | 1 | 0, string> = {
   3: "Data in Europe on the company's own or European-owned servers, or self-hosted.",
   2: 'Data stored in Europe, but at least one hosting or AI provider is US-owned (e.g. AWS, Azure, Google Cloud), or some processing happens in the US.',
-  1: 'Data stored in the US unless you pay for something else.',
-  0: "We couldn't find where the data is hosted in the company's own documents yet.",
+  1: 'Data stored outside Europe by default (in the US or worldwide).',
+  0: "We couldn't confirm where the data is hosted, or who runs the servers, yet.",
 };
