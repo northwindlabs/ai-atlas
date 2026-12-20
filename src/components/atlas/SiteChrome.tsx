@@ -20,6 +20,8 @@ export function SiteHeader() {
           <a href={REPO} target="_blank" rel="noopener noreferrer">
             GitHub ↗
           </a>
+          {/* Last on purpose: on phones only the last link shows (GitHub is in the footer too). */}
+          <Link href="/#work-with-me">Work with me</Link>
         </nav>
       </div>
     </header>
@@ -44,6 +46,7 @@ export function SiteFooter() {
             Contribute on GitHub
           </a>
           <a href="mailto:contact@aiatlas.eu">contact@aiatlas.eu</a>
+          <Link href="/#work-with-me">Work with me</Link>
           <Link href="/privacy">Privacy</Link>
         </div>
       </div>

@@ -214,11 +214,11 @@ export const SOV: Record<0 | 1 | 2 | 3, { t: string; s: string }> = {
   },
   1: {
     t: 'US by default',
-    s: 'Data stored in the US unless you pay for something else',
+    s: 'Data stored outside Europe by default (in the US or worldwide)',
   },
   0: {
-    t: 'Hosting not found yet',
-    s: "We couldn't find where the data is hosted in the company's own documents yet",
+    t: 'Hosting not confirmed yet',
+    s: "We couldn't confirm where the data is hosted, or who runs the servers, yet",
   },
 };
 
