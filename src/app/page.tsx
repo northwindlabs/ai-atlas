@@ -247,15 +247,14 @@ export default function Home() {
               where a website&apos;s images load or which CDN it uses.
             </p>
             <p>
-              <b>Fully European</b> appears only when three things are checked:
-              European-owned servers in Europe, a European legal entity found in
-              the company&apos;s own documents, and AI that runs in Europe (the
-              company&apos;s own model, a European provider&apos;s, an open
+              <b>Fully European</b> means three things: European-owned servers
+              in Europe, a European legal entity, and AI that runs in Europe
+              (the company&apos;s own model, a European provider&apos;s, an open
               model hosted in Europe, or one on your own servers). An open model
               runs on the host&apos;s servers, so prompts never reach the
               company that made it. If an AI provider isn&apos;t named, there is
-              no badge. Each Fully European card links to the proof and says
-              what it covers.
+              no badge. Open a card to see what it covers and the sources behind
+              each part.
             </p>
             <p>
               <b>European option</b> means a fully European setup exists, for

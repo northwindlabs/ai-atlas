@@ -53,6 +53,115 @@ export interface Item {
   sourcesVerified?: string;
   /** Curated: a European setup exists, but isn't the default or only option. */
   europeanOption?: { why: string; proofUrls: string[]; checked: string };
+  /** Exact sentences from the sources, each backing one fact on the card. */
+  quotes?: Quote[];
+}
+
+/** Which fact on the card a quote backs. */
+export type QuoteFor = 'company' | 'hosting' | 'region' | 'ai' | 'other';
+
+export interface Quote {
+  /** One of the item's sources. Absent for a statement confirmed in writing. */
+  url?: string;
+  /**
+   * Copied word for word from that page; " · " joins table cells. For a statement given by the
+   * company: our sentence, which the company approved in writing.
+   */
+  text: string;
+  for: QuoteFor;
+  /**
+   * Only set by the Atlas editor, never by a script or bot: the date the
+   * company confirmed this in writing (the email is kept privately). Used
+   * when the fact isn't on the company's public pages.
+   */
+  confirmed?: string;
+  /**
+   * Where to find the quote when it's hidden on load (a pop-up, tab or
+   * accordion), since the highlight can't reach hidden text.
+   */
+  where?: string;
+  /**
+   * Set by the quote check: the quote is on the page but hidden on load, e.g.
+   * "a pop-up", "a collapsed section" or "a tab", so it can't be highlighted.
+   */
+  hidden?: string;
+  /**
+   * Set by the quote check: a copy of the source in the Internet Archive that
+   * contains the quote (`verified: false` if it couldn't be confirmed). Shown
+   * when the quote is gone from the live page.
+   */
+  archive?: { url: string; date: string; of: string; verified?: boolean };
+  /** Shown with a confirmed statement, e.g. a conflict of interest. */
+  note?: string;
+  /** Set by `npm run check:quotes -- --write`: the last automatic check. */
+  checked?: string;
+  /**
+   * The day a person read this quote against the card's claim and confirmed
+   * it, in the Atlas review. Set by the review's apply step.
+   */
+  reviewed?: string;
+  /** true: on the page word for word. false: not found. null: the site blocked the check. */
+  found?: boolean | null;
+}
+
+export const QUOTE_FOR: Record<QuoteFor, string> = {
+  company: 'Company',
+  hosting: 'Hosting',
+  region: 'Region choice',
+  ai: 'AI',
+  other: 'Other',
+};
+
+/**
+ * Link that opens the page scrolled to the quote, highlighted (a text
+ * fragment, supported by all major browsers). If the sentence has changed,
+ * the page simply opens at the top.
+ */
+/** Text-fragment encoding: "-" and "," have a meaning there, so escape them. */
+const encodeFragment = (text: string) =>
+  encodeURIComponent(text).replace(/-/g, '%2D').replace(/,/g, '%2C');
+
+/** The part of the quote the browser should look for. */
+function fragmentFor(quote: string): string {
+  const cells = quote.split(' · ');
+  const words = quote.split(/\s+/);
+  // " · " joins table cells: match from the first cell to the last.
+  if (cells.length > 1)
+    return `${encodeFragment(cells[0])},${encodeFragment(cells[cells.length - 1])}`;
+  // Long quotes: from the first words to the last ones.
+  if (quote.length > 300)
+    return `${encodeFragment(words.slice(0, 5).join(' '))},${encodeFragment(words.slice(-5).join(' '))}`;
+  return encodeFragment(quote);
+}
+
+// A raw Markdown copy of a docs page (Nebius serves pages as .md too).
+const MARKDOWN_PAGE = /\.md(?=$|[?#])/;
+
+/**
+ * A quote as readers see it. Quotes from a raw Markdown page keep its marks
+ * (`code`, * bullets) so the quote check finds them word for word; on the
+ * web page those marks aren't there, so they're left out here.
+ */
+export function readableQuoteText(
+  url: string | undefined,
+  text: string
+): string {
+  if (!url || !MARKDOWN_PAGE.test(url)) return text;
+  return text
+    .replace(/`/g, '')
+    .replace(/\*\*/g, '')
+    .replace(/(^|\s)\*\s+/g, '$1')
+    .trim();
+}
+
+/**
+ * The page with the quote highlighted. For a raw Markdown page, the normal
+ * web page instead: browsers can't highlight inside a .md file.
+ */
+export function highlightUrl(url: string, text: string): string {
+  const pageUrl = url.replace(MARKDOWN_PAGE, '');
+  const separator = pageUrl.includes('#') ? '' : '#';
+  return `${pageUrl}${separator}:~:text=${fragmentFor(readableQuoteText(url, text).trim())}`;
 }
 
 export interface AtlasData {
@@ -246,8 +355,13 @@ export function buildLinker(items: Item[]) {
       const t = amap[m[0]];
       if (!t || t === self) continue;
       if (m.index! > last) out.push(text.slice(last, m.index));
-      out.push({ alias: m[0], target: t });
-      last = m.index! + m[0].length;
+      // Keep the whole word inside the link, so the arrow comes after it:
+      // "Mistral's →", not "Mistral → 's".
+      const end = m.index! + m[0].length;
+      const tail =
+        text.slice(end).match(/^(?:['’]s\b|-[\p{L}\d]+)/u)?.[0] ?? '';
+      out.push({ alias: m[0] + tail, target: t });
+      last = end + tail.length;
     }
     if (last < text.length) out.push(text.slice(last));
     return out;

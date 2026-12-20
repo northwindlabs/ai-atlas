@@ -32,7 +32,7 @@ export function GET() {
     'How to read the labels:',
     '- Hosting score 3/3: European-owned servers in Europe. 2/3: data in Europe, but at least one hosting or AI provider is US-owned or some processing happens in the US. 1/3: data hosted outside Europe or by default in the US. 0: hosting not found yet.',
     "- AI: 'European AI' = the company's own or a European provider's models. 'Open models, hosted in Europe' = open-weight models (e.g. Qwen, Llama, Mistral) run on European servers, so prompts never reach the model maker. 'Choose EU or US models', 'European + US AI' and 'US AI models' as named.",
-    '- Fully European: European-owned hosting, a checked European legal entity and AI that runs in Europe, each with proof links.',
+    '- Fully European: European-owned hosting, a European legal entity and AI that runs in Europe. Each service lists its sources.',
     '',
     '## Data',
     '',

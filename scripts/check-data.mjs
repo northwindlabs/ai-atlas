@@ -22,6 +22,68 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(data.checked || ''))
 if (!Array.isArray(data.items)) errors.push('"items" must be an array');
 
 const seen = new Set();
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const QUOTE_FOR = ['company', 'hosting', 'region', 'ai', 'other'];
+
+/**
+ * Once a card has quotes, each main fact should have one (like Wikipedia's
+ * "citation needed"). Unknown facts don't need one.
+ */
+function checkQuoteCoverage(item, name) {
+  if (!Array.isArray(item.quotes) || !item.quotes.length) return;
+  const hasQuoteFor = (fact) => item.quotes.some((quote) => quote.for === fact);
+  const isUnknown = (value) =>
+    !value || /^(unknown|unverified|not )/i.test(value);
+  const factsThatNeedAQuote = [
+    ['company', true],
+    ['hosting', !isUnknown(item.provider)],
+    ['ai', item.ai?.c !== 'unk'],
+    ['region', !!item.regionChoice],
+  ];
+  for (const [fact, applies] of factsThatNeedAQuote)
+    if (applies && !hasQuoteFor(fact))
+      warn(name, `has quotes, but none for ${fact}`);
+}
+
+/** Checks the fields of one quote. */
+function checkQuote(item, name, quote) {
+  if (quote.url === undefined) {
+    // A statement the company gave in writing: added by hand only.
+    if (!DATE.test(quote.confirmed ?? ''))
+      err(name, 'a quote without a URL needs a "confirmed" YYYY-MM-DD date');
+  } else if (!item.sources?.includes(quote.url))
+    err(name, `quote URL is not one of the sources: ${quote.url}`);
+  const hasValidArchive =
+    /^https:\/\/web\.archive\.org\/web\/\d{14}\//.test(quote.archive?.url) &&
+    DATE.test(quote.archive?.date);
+  if (quote.archive !== undefined && !hasValidArchive)
+    err(name, 'quote "archive" needs a web.archive.org url and a date');
+  for (const field of ['hidden', 'where', 'note'])
+    if (quote[field] !== undefined && typeof quote[field] !== 'string')
+      err(name, `quote "${field}" must be text`);
+  if (
+    typeof quote.text !== 'string' ||
+    quote.text.length < 10 ||
+    quote.text.length > 400
+  )
+    err(name, 'quote text must be 10–400 characters');
+  if (quote.checked !== undefined && !DATE.test(quote.checked))
+    err(name, 'quote "checked" must be a YYYY-MM-DD date');
+  if (quote.reviewed !== undefined && !DATE.test(quote.reviewed))
+    err(name, 'quote "reviewed" must be a YYYY-MM-DD date');
+  if (quote.found !== undefined && ![true, false, null].includes(quote.found))
+    err(name, 'quote "found" must be true, false or null');
+  if (!QUOTE_FOR.includes(quote.for))
+    err(name, `quote "for" must be ${QUOTE_FOR.join(', ')}`);
+}
+
+/** Checks a card's list of quotes. */
+function checkQuotes(item, name) {
+  if (item.quotes === undefined) return;
+  if (!Array.isArray(item.quotes)) return err(name, '"quotes" must be a list');
+  for (const quote of item.quotes) checkQuote(item, name, quote);
+}
+
 for (const i of data.items || []) {
   const n = i.name || '(no name)';
   // The public file must never carry internal research: that lives in the
@@ -126,6 +188,8 @@ for (const i of data.items || []) {
       }
     });
   }
+  checkQuoteCoverage(i, n);
+  checkQuotes(i, n);
 }
 
 if (warnings.length)

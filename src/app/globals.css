@@ -929,6 +929,74 @@ a.pill.xl {
   margin-left: 6px;
   white-space: nowrap;
 }
+.qbtn {
+  margin-left: 4px;
+  padding: 0 8px;
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--fg);
+  background: var(--mark-soft);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  cursor: pointer;
+  vertical-align: 1px;
+}
+.qbtn:hover {
+  border-color: var(--fg);
+}
+.qbtn.warn {
+  background: var(--s1-soft, #fbe3dc);
+  color: var(--s1);
+}
+.quotes {
+  list-style: none;
+  margin: 6px 0 4px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  font-weight: 400;
+}
+.quotes li {
+  background: var(--sunk);
+  border-left: 3px solid var(--mark);
+  border-radius: 0 8px 8px 0;
+  padding: 8px 10px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.quotes li.warn {
+  border-left-color: var(--s1);
+}
+.quotes q,
+.quotes .qtext {
+  display: block;
+  margin: 0;
+}
+.qneed {
+  margin-left: 4px;
+  font-size: 11px;
+  font-style: italic;
+  color: var(--muted);
+  border-bottom: 1px dotted var(--muted);
+  cursor: help;
+  white-space: nowrap;
+}
+.qstat {
+  display: block;
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.qstat.warn {
+  color: var(--s1);
+}
+.quotes a {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+}
 .foot {
   display: flex;
   flex-wrap: wrap;
