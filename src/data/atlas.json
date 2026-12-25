@@ -4318,6 +4318,33 @@
         "t": "Open models run in EU data centres; its chat product can also use OpenAI, Anthropic and others if you switch them on"
       }
     }
+    ,
+    {
+      "name": "MartLLM",
+      "desc": "OpenAI- and Anthropic-compatible market for 1,400+ text, image, video and audio models, with the price per call shown before it runs",
+      "country": "🇺🇸",
+      "hq": "🇺🇸",
+      "legal": "🇺🇸",
+      "link": "https://martllm.com/",
+      "cats": ["marketplace", "inference", "models"],
+      "provider": null,
+      "providerCountry": null,
+      "location": null,
+      "selfHost": "no",
+      "sov": 1,
+      "sources": [
+        "https://martllm.com/terms",
+        "https://martllm.com/privacy"
+      ],
+      "status": "proposed",
+      "labels": [],
+      "parent": null,
+      "evidence": "website",
+      "ai": {
+        "c": "choice",
+        "t": "Sellers set their own offers and you pick one per request, so the model vendor varies by offer"
+      }
+    }
   ],
   "checked": "2026-12-20"
 }
