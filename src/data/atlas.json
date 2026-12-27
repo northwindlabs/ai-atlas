@@ -4317,6 +4317,94 @@
         "c": "open",
         "t": "Open models run in EU data centres; its chat product can also use OpenAI, Anthropic and others if you switch them on"
       }
+    },
+    {
+      "name": "GreenPT",
+      "desc": "AI chat and coding tools with an OpenAI-compatible API for open-weight models.",
+      "country": "🇳🇱",
+      "hq": "🇳🇱",
+      "legal": "🇳🇱",
+      "link": "https://greenpt.com/",
+      "cats": ["inference", "chat", "coding"],
+      "provider": "EU hosts include Scaleway (France) and Verda (Finland). Neuralwatt handles the separate US endpoint.",
+      "providerCountry": "mixed",
+      "location": "eu (default), us (opt-in)",
+      "selfHost": null,
+      "sov": 0,
+      "ai": {
+        "c": "open",
+        "t": "The EU API offers DeepSeek V4.1 Flash 1214 and GLM-5.4."
+      },
+      "evidence": "policy",
+      "sources": [
+        "https://docs.greenpt.ai/privacy/terms",
+        "https://docs.greenpt.ai/privacy/processor",
+        "https://docs.greenpt.ai/regions",
+        "https://docs.greenpt.ai/privacy/privacy-policy",
+        "https://docs.greenpt.ai/model-cards",
+        "https://greenpt.com/api"
+      ],
+      "quotes": [
+        {
+          "url": "https://docs.greenpt.ai/privacy/terms",
+          "text": "GreenPT BV Plompetorengracht 4, 3512 CC Utrecht, Netherlands",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "company"
+        },
+        {
+          "url": "https://docs.greenpt.ai/privacy/processor",
+          "text": "Scaleway SAS · Paris, France (EU) · AI model hosting (GPU)",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "hosting"
+        },
+        {
+          "url": "https://docs.greenpt.ai/privacy/processor",
+          "text": "Verda · Finland (EU) · AI model hosting",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "hosting"
+        },
+        {
+          "url": "https://docs.greenpt.ai/privacy/processor",
+          "text": "Neuralwatt Inc. serves the models offered on our US endpoint.",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "hosting"
+        },
+        {
+          "url": "https://docs.greenpt.ai/regions",
+          "text": "The default GreenPT endpoint always uses EU inference; to use US inference, call the US endpoint explicitly.",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "region"
+        },
+        {
+          "url": "https://docs.greenpt.ai/privacy/privacy-policy",
+          "text": "Most of the AI models that answer you are open-weights models that GreenPT hosts itself",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "ai"
+        },
+        {
+          "url": "https://docs.greenpt.ai/model-cards",
+          "text": "deepseek-v4.1-flash-1214 · Everyday coding · 1M tokens · EU",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "ai"
+        },
+        {
+          "url": "https://docs.greenpt.ai/model-cards",
+          "text": "glm-5.4 · Demanding agentic coding · 1M tokens · EU",
+          "checked": "2026-12-27",
+          "found": true,
+          "for": "ai"
+        }
+      ],
+      "labels": [],
+      "parent": null,
+      "status": "proposed"
     }
   ],
   "checked": "2026-12-20"
